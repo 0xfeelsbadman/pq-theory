@@ -15,6 +15,23 @@
       "title": "Reed-Solomon tensor batching one step past k + 3t <= n: threshold |S|^m - (|S| - max(t+1, floor(n/t)))^m; #143's threshold survives iff floor(n/t) <= t+1",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "950",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "950",
+        "problem": "pq-theory",
+        "returned_points": "190",
+        "total_award_budgets": "63200",
+        "total_awarded": "62965",
+        "total_impact_points": "2419",
+        "total_initial_points": "60546",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "10286",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-352-ca5fe288958e-ff60d64a720a.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48918429599",
-      "updatedAt": "2026-12-12T12:13:55.877Z",
+      "updatedAt": "2026-12-12T12:14:00.660Z",
       "commentId": 7647931737,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-353-de6548153ce3-ae8bcefa7878",

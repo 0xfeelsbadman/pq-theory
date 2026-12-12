@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact unique-decoding folding constant l*|D'| for folding along any polynomial map, attained on FRI domains of every arity and radius",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,7 +23,7 @@
       ],
       "report": "reports/pr-410-53e16ac30dd2-b9ada92d828f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49002060569",
-      "updatedAt": "2026-12-12T19:36:44.001Z",
+      "updatedAt": "2026-12-12T19:36:48.283Z",
       "commentId": 7658148006,
       "needsResume": true
     },

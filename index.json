@@ -15,6 +15,23 @@
       "title": "Summit T5.1 — Sharp power-batching correlated agreement and exact (r-1) exceptional sets for RS codes",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "300",
+        "problem": "pq-theory",
+        "returned_points": "60",
+        "total_award_budgets": "77350",
+        "total_awarded": "77050",
+        "total_impact_points": "3029",
+        "total_initial_points": "74021",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "12441",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-417-0516dcd4a8d9-1ead716f6b62.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T20:48:17.303Z",
+      "updatedAt": "2026-12-12T20:48:21.501Z",
       "commentId": 7659265024,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-309-e28b25d7958a-90175380941b",

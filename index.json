@@ -15,6 +15,23 @@
       "title": "Summit T5: interleaved Reed-Solomon lines at redundancy t+1 have at most C(n,t) close seeds for all n,t, every t-set rigid, harmonic attainment",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1875",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1875",
+        "problem": "pq-theory",
+        "returned_points": "375",
+        "total_award_budgets": "76875",
+        "total_awarded": "76575",
+        "total_impact_points": "3029",
+        "total_initial_points": "73546",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "12346",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-415-94ffa7c22b98-af8311de232b.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49005093934",
-      "updatedAt": "2026-12-12T20:23:52.733Z",
+      "updatedAt": "2026-12-12T20:23:58.412Z",
       "commentId": 7658833620,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-413-3a8293fd486d-45c7cf7890ec",

@@ -15,6 +15,23 @@
       "title": "Exact support capacity for simultaneous tagged chained-hash extensions to a fixed root in the compressed QROM",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "19162",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "19479",
+        "problem": "pq-theory",
+        "returned_points": "3542",
+        "total_award_budgets": "62725",
+        "total_awarded": "62490",
+        "total_impact_points": "2419",
+        "total_initial_points": "60071",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "10191",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-322-b1bcdbf3d944-403a180a37ed.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48918364312",
-      "updatedAt": "2026-12-12T11:36:57.077Z",
+      "updatedAt": "2026-12-12T11:37:01.639Z",
       "commentId": 7650120079,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-103-0246fbfc4d51-7c578db44c6d",

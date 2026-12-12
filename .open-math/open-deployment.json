@@ -16,7 +16,7 @@
   "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
   "codeHash": "ec167785a2121827871821ae0aaec3e4719d9e577e797faeeceb7a5c93843205",
   "initialCodeHash": "e13e82ed2c6fa08b2d47f64ba0a8fc8a31a227e13943d1925727033cc68b962d",
-  "protocolCommit": "addd924bc8e2799b05806656e5b56135471e5b1b",
+  "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
   "deploymentTx": "0x4df2a8bf0492d1103393ca74ea0391da59475922efb073e2fdd45e9687764401",
   "legacyLedgers": []
 }

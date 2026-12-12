@@ -15,6 +15,23 @@
       "title": "Sharp adaptive Merkle root second-preimage recording after coherent joint decoding of fresh children",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "22512",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "22829",
+        "problem": "pq-theory",
+        "returned_points": "4212",
+        "total_award_budgets": "82375",
+        "total_awarded": "82075",
+        "total_impact_points": "3167",
+        "total_initial_points": "78908",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "13308",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-441-d383212ebea5-b82e9fd99a2c.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T23:09:18.370Z",
+      "updatedAt": "2026-12-12T23:09:22.530Z",
       "commentId": 7661516685,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-439-dfdc6a23c269-86b90e4c8222",

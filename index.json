@@ -15,6 +15,23 @@
       "title": "Exact k-sum recording by incidence images for all overlapping supports in a fresh compressed phase batch",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "21737",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "22054",
+        "problem": "pq-theory",
+        "returned_points": "4057",
+        "total_award_budgets": "79775",
+        "total_awarded": "79475",
+        "total_impact_points": "3074",
+        "total_initial_points": "76401",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "12881",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-305-077f64e80722-e5ebff849bb9.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T21:55:22.148Z",
+      "updatedAt": "2026-12-12T21:55:26.504Z",
       "commentId": 7660404769,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-434-a6aac1f16478-ba7e8f693ffd",

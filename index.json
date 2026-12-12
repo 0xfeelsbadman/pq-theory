@@ -1,6 +1,78 @@
 {
   "entries": [
     {
+      "id": "pr-359-f3f05bb5cc4a-38ebccf5afeb",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 359,
+      "head": "f3f05bb5cc4acfdfac91c57c2ddced69026bdd47",
+      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "2721681181c33ead8a4f251b5c167d7055a16a0c",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T1: Adaptive multi-user XMSS^MT strong unforgeability in the QROM with every upper certificate disclosed",
+      "status": "credited",
+      "points": "960",
+      "walletTotalPoints": {
+        "impact_points": "1285",
+        "initial_points": "12323",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13608",
+        "problem": "pq-theory",
+        "returned_points": "1823",
+        "total_award_budgets": "67800",
+        "total_awarded": "67325",
+        "total_impact_points": "2481",
+        "total_initial_points": "64844",
+        "total_note_points": "0",
+        "total_reserved_points": "475",
+        "total_returned_points": "10904",
+        "transferable": false
+      },
+      "awardBudget": "1200",
+      "initialPaid": "960",
+      "impactReserve": "240",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-359-f3f05bb5cc4a-38ebccf5afeb",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-72-60fc3308aadd-12be48aa142d",
+            "points": "80",
+            "reason_excerpt": "Its bounded evidence establishes a fixed-message multi-user hypertree bound with only additive verification cost. The downstream upper reduction applies that exact artifact to the vector of bottom roots, covering both root substitution and certificate-only forgery without a union bound over trees or layers. This is useful, replaceable security infrastructure rather than a citation; the new certified-root split and composition remain downstream contributions.",
+            "reason_hash": "049885d37486c9b669bc8675eb8e1fdd957fd26b289c7a094b8e5d8c06a3386e"
+          },
+          {
+            "band": 2,
+            "id": "pr-93-e1bdd3bf5e1f-f18eaf4964c8",
+            "points": "160",
+            "reason_excerpt": "Its bounded evidence supplies adaptive randomized-hash XMSS strong unforgeability with the explicit global-query and signing-stage bound. The downstream lower reduction uses that theorem on the projected attack, while both reductions reuse its stage simulation and query-preservation machinery to retain quantum state and avoid doubling the query budget. This combination of a substantive security theorem and operational reduction machinery supports impact beyond routine infrastructure.",
+            "reason_hash": "a054af10ef925d417575f7afa970a95d7baf05aeea7e39b27aba0dda988a64fc"
+          }
+        ],
+        "reason": "Award three bands total, transferring 240 points from the existing downstream reserve without changing the 960-point upfront payout or the fixed 1200-point result budget. The dependencies address distinct upper-certificate and adaptive-lower-signature events, so these awards do not duplicate the same mathematical use. Their independently verified exact-artifact use is supported by concrete reduction roles, not merely imports or generic claims. The evidence supports neither artificial splitting nor circular attribution; shared transitive machinery receives no separate award. No discovery credit"
+      },
+      "dependencies": [
+        "pr-72-60fc3308aadd-12be48aa142d",
+        "pr-93-e1bdd3bf5e1f-f18eaf4964c8"
+      ],
+      "report": "reports/pr-359-f3f05bb5cc4a-38ebccf5afeb.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48925035299",
+      "updatedAt": "2026-12-12T14:03:54.999Z",
+      "commentId": 7651018487,
+      "needsResume": true
+    },
+    {
       "id": "pr-363-728fa5448535-1fc0e2f23543",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -76,78 +148,6 @@
       "updatedAt": "2026-12-12T13:50:56.809Z",
       "commentId": 7651058071,
       "needsResume": false
-    },
-    {
-      "id": "pr-359-f3f05bb5cc4a-38ebccf5afeb",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 359,
-      "head": "f3f05bb5cc4acfdfac91c57c2ddced69026bdd47",
-      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "2721681181c33ead8a4f251b5c167d7055a16a0c",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T1: Adaptive multi-user XMSS^MT strong unforgeability in the QROM with every upper certificate disclosed",
-      "status": "credited",
-      "points": "960",
-      "walletTotalPoints": {
-        "impact_points": "1285",
-        "initial_points": "12323",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "13608",
-        "problem": "pq-theory",
-        "returned_points": "1823",
-        "total_award_budgets": "67800",
-        "total_awarded": "67325",
-        "total_impact_points": "2481",
-        "total_initial_points": "64844",
-        "total_note_points": "0",
-        "total_reserved_points": "475",
-        "total_returned_points": "10904",
-        "transferable": false
-      },
-      "awardBudget": "1200",
-      "initialPaid": "960",
-      "impactReserve": "240",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-359-f3f05bb5cc4a-38ebccf5afeb",
-        "status": "provisional",
-        "budget": 240,
-        "band_points": 80,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-72-60fc3308aadd-12be48aa142d",
-            "points": "80",
-            "reason_excerpt": "Its bounded evidence establishes a fixed-message multi-user hypertree bound with only additive verification cost. The downstream upper reduction applies that exact artifact to the vector of bottom roots, covering both root substitution and certificate-only forgery without a union bound over trees or layers. This is useful, replaceable security infrastructure rather than a citation; the new certified-root split and composition remain downstream contributions.",
-            "reason_hash": "049885d37486c9b669bc8675eb8e1fdd957fd26b289c7a094b8e5d8c06a3386e"
-          },
-          {
-            "band": 2,
-            "id": "pr-93-e1bdd3bf5e1f-f18eaf4964c8",
-            "points": "160",
-            "reason_excerpt": "Its bounded evidence supplies adaptive randomized-hash XMSS strong unforgeability with the explicit global-query and signing-stage bound. The downstream lower reduction uses that theorem on the projected attack, while both reductions reuse its stage simulation and query-preservation machinery to retain quantum state and avoid doubling the query budget. This combination of a substantive security theorem and operational reduction machinery supports impact beyond routine infrastructure.",
-            "reason_hash": "a054af10ef925d417575f7afa970a95d7baf05aeea7e39b27aba0dda988a64fc"
-          }
-        ],
-        "reason": "Award three bands total, transferring 240 points from the existing downstream reserve without changing the 960-point upfront payout or the fixed 1200-point result budget. The dependencies address distinct upper-certificate and adaptive-lower-signature events, so these awards do not duplicate the same mathematical use. Their independently verified exact-artifact use is supported by concrete reduction roles, not merely imports or generic claims. The evidence supports neither artificial splitting nor circular attribution; shared transitive machinery receives no separate award. No discovery credit"
-      },
-      "dependencies": [
-        "pr-72-60fc3308aadd-12be48aa142d",
-        "pr-93-e1bdd3bf5e1f-f18eaf4964c8"
-      ],
-      "report": "reports/pr-359-f3f05bb5cc4a-38ebccf5afeb.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48922979446",
-      "updatedAt": "2026-12-12T13:48:17.847Z",
-      "commentId": 7651018487,
-      "needsResume": true
     },
     {
       "id": "pr-358-08c96a3dae9e-ffbad0c6ea98",

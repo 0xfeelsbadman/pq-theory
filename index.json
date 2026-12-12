@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: Reed-Solomon curves s steps past k + (d+2)t <= n, every s with 2s <= d + 1, every t: at most max(d(t+1), floor((n+s-1)/t)) close seeds, attained",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-353-de6548153ce3-ae8bcefa7878.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48918429599",
-      "updatedAt": "2026-12-12T12:11:42.051Z",
+      "updatedAt": "2026-12-12T12:11:47.633Z",
       "commentId": 7649153525,
       "needsResume": true
     },

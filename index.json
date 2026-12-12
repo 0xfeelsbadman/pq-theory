@@ -15,6 +15,23 @@
       "title": "Sharp joint fixed-point and two-cycle recording for arbitrary pair sets in fresh compressed phase batches",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "20562",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "20879",
+        "problem": "pq-theory",
+        "returned_points": "3822",
+        "total_award_budgets": "75700",
+        "total_awarded": "75400",
+        "total_impact_points": "3029",
+        "total_initial_points": "72371",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "12111",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-310-b507606fe83f-1e47b75aef60.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49005093934",
-      "updatedAt": "2026-12-12T19:57:34.074Z",
+      "updatedAt": "2026-12-12T19:57:39.681Z",
       "commentId": 7657132343,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-411-5959cd15d7ea-adde939e2b18",

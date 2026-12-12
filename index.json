@@ -15,13 +15,30 @@
       "title": "Summit T2: exact Keccak chi-layer impossible-differential law: parity-check witnesses, 317/1024 attainable, codimension 320-960",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-theory",
+        "returned_points": "0",
+        "total_award_budgets": "72325",
+        "total_awarded": "72090",
+        "total_impact_points": "2894",
+        "total_initial_points": "69196",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "11636",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-396-8d52e7369f46-d62ca3a81880.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48984751087",
-      "updatedAt": "2026-12-12T17:13:11.766Z",
+      "updatedAt": "2026-12-12T17:13:18.948Z",
       "commentId": 7655540322,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-393-00babf65b33a-be537d0e5573",

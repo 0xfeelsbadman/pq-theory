@@ -15,6 +15,23 @@
       "title": "Sharp unique-decoding correlated agreement: more than l*n close seeds force a joint fit (lines: exactly n at every radius, with #82; #26 had l(n+e))",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "272",
+        "initial_points": "2038",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2310",
+        "problem": "pq-theory",
+        "returned_points": "118",
+        "total_award_budgets": "66600",
+        "total_awarded": "66365",
+        "total_impact_points": "2481",
+        "total_initial_points": "63884",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "10904",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-358-08c96a3dae9e-ffbad0c6ea98.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48922979446",
-      "updatedAt": "2026-12-12T13:39:57.360Z",
+      "updatedAt": "2026-12-12T13:40:02.493Z",
       "commentId": 7650900432,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-359-f3f05bb5cc4a-38ebccf5afeb",

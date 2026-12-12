@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-353-de6548153ce3-ae8bcefa7878",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 353,
+      "head": "de6548153ce3c90d5deb725428be490c67a30c0a",
+      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "2721681181c33ead8a4f251b5c167d7055a16a0c",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T5: Reed-Solomon curves s steps past k + (d+2)t <= n, every s with 2s <= d + 1, every t: at most max(d(t+1), floor((n+s-1)/t)) close seeds, attained",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "203",
+        "initial_points": "5457",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5660",
+        "problem": "pq-theory",
+        "returned_points": "657",
+        "total_award_budgets": "63675",
+        "total_awarded": "63345",
+        "total_impact_points": "2419",
+        "total_initial_points": "60926",
+        "total_note_points": "0",
+        "total_reserved_points": "330",
+        "total_returned_points": "10286",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-353-de6548153ce3-ae8bcefa7878",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-293-03f669a2f16e-7493ce9adf4e",
+            "points": "62",
+            "reason_excerpt": "The settled downstream proof uses PR #293 in the proof body, not merely by citation: its Close/Joint/quotWord definitions frame the theorem, joint_of_room is applied in excess_lt, and fibres plus b_vanish, b_natDeg, and poly_eq_of_agree support attain and punctured. This is substantive, non-routine mathematical reuse that supplies the s=1 forcing step and fibre-domain construction, while the downstream record adds the new covering lemma and general s count. The reuse is not artificial, circular, or duplicative, and it is not unusually strong enough for band 3.",
+            "reason_hash": "4204107f0523aef2477b06b34053b015e036f8aedec25e83c54a95ae002b9f31"
+          }
+        ],
+        "reason": "One eligible earlier record is supported by verified proof-body use. PR #293 is used as a mathematical foundation for the downstream theorem's definitions, forcing lemma, and attainment construction, so it earns substantive reuse credit at band 2. No other eligible IDs are listed, and the fixed reserve should not be spent beyond this supported allocation."
+      },
+      "dependencies": [
+        "pr-293-03f669a2f16e-7493ce9adf4e"
+      ],
+      "report": "reports/pr-353-de6548153ce3-ae8bcefa7878.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48918429599",
+      "updatedAt": "2026-12-12T12:28:30.654Z",
+      "commentId": 7649153525,
+      "needsResume": true
+    },
+    {
       "id": "pr-355-6f60178c35c8-b730871f89ba",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -62,70 +126,6 @@
       "updatedAt": "2026-12-12T12:24:09.940Z",
       "commentId": 7649464772,
       "needsResume": false
-    },
-    {
-      "id": "pr-353-de6548153ce3-ae8bcefa7878",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 353,
-      "head": "de6548153ce3c90d5deb725428be490c67a30c0a",
-      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "2721681181c33ead8a4f251b5c167d7055a16a0c",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T5: Reed-Solomon curves s steps past k + (d+2)t <= n, every s with 2s <= d + 1, every t: at most max(d(t+1), floor((n+s-1)/t)) close seeds, attained",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "203",
-        "initial_points": "5457",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "5660",
-        "problem": "pq-theory",
-        "returned_points": "657",
-        "total_award_budgets": "63675",
-        "total_awarded": "63345",
-        "total_impact_points": "2419",
-        "total_initial_points": "60926",
-        "total_note_points": "0",
-        "total_reserved_points": "330",
-        "total_returned_points": "10286",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-353-de6548153ce3-ae8bcefa7878",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-293-03f669a2f16e-7493ce9adf4e",
-            "points": "62",
-            "reason_excerpt": "The settled downstream proof uses PR #293 in the proof body, not merely by citation: its Close/Joint/quotWord definitions frame the theorem, joint_of_room is applied in excess_lt, and fibres plus b_vanish, b_natDeg, and poly_eq_of_agree support attain and punctured. This is substantive, non-routine mathematical reuse that supplies the s=1 forcing step and fibre-domain construction, while the downstream record adds the new covering lemma and general s count. The reuse is not artificial, circular, or duplicative, and it is not unusually strong enough for band 3.",
-            "reason_hash": "4204107f0523aef2477b06b34053b015e036f8aedec25e83c54a95ae002b9f31"
-          }
-        ],
-        "reason": "One eligible earlier record is supported by verified proof-body use. PR #293 is used as a mathematical foundation for the downstream theorem's definitions, forcing lemma, and attainment construction, so it earns substantive reuse credit at band 2. No other eligible IDs are listed, and the fixed reserve should not be spent beyond this supported allocation."
-      },
-      "dependencies": [
-        "pr-293-03f669a2f16e-7493ce9adf4e"
-      ],
-      "report": "reports/pr-353-de6548153ce3-ae8bcefa7878.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48918429599",
-      "updatedAt": "2026-12-12T12:22:32.159Z",
-      "commentId": 7649153525,
-      "needsResume": true
     },
     {
       "id": "pr-352-ca5fe288958e-ff60d64a720a",

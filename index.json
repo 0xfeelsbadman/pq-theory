@@ -20,14 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-403-eb912448e609-f876660abda4",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-92-c3036d38492c-226234d37f41",
+            "points": "21",
+            "reason_excerpt": "The verified reuse is mathematically useful: lambda injectivity fixes the predecessor, translation and compatibility lemmas reduce the analysis to 50 orientations and permitted row outputs, and the active-row weight lemma converts forced-bit certificates into lower bounds. This is replaceable infrastructure, not reuse of the earlier numerical minimum of 32; the conjunction-and-projection reference to that minimum earns no credit.",
+            "reason_hash": "3519378824cc7d43d29d1f73f9dbc9c135b58dd761ca48d4dc18c1f5d8cd9864"
+          },
+          {
+            "band": 1,
+            "id": "pr-140-d777f971c78a-0b5b5824db6b",
+            "points": "21",
+            "reason_excerpt": "The row-weight bridge, lane conversion and round-difference lemmas connect the new certificates to the explicit EthLib restriction weight and support replay of attaining witnesses for arbitrary round indices. This is a distinct, useful but replaceable interface contribution. The numerical bound of 37 is not a premise, and its conjunction-and-projection inclusion earns no credit.",
+            "reason_hash": "fc171a9d9624a62f99096b310ad7535f86c42d724a8fb8161a4eb2944a86c06e"
+          }
+        ],
+        "reason": "Award two bands total for concrete infrastructure reuse, not discovery of the sharp bound of 214. The credited roles are distinct: compatibility and symmetry reduction versus the explicit-weight and round-witness bridge. No additional credit is justified by citations, artificial theorem packaging, circular attribution or duplicated underlying infrastructure. Neither dependency demonstrates impact beyond band1 on the supplied evidence. Allocate 42 points from the existing 65-point reserve and return 23 to the downstream contributor; the upfront payout remains unchanged, with no extra issuance o"
+      },
       "dependencies": [
         "pr-92-c3036d38492c-226234d37f41",
         "pr-140-d777f971c78a-0b5b5824db6b"
       ],
       "report": "reports/pr-403-eb912448e609-f876660abda4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48987057405",
-      "updatedAt": "2026-12-12T18:13:51.107Z",
+      "updatedAt": "2026-12-12T18:13:57.316Z",
       "commentId": 7656679067,
       "needsResume": true
     },

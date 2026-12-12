@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Exact unique-decoding folding constant l*|D'| for folding along any polynomial map, attained on FRI domains of every arity and radius",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "352",
         "initial_points": "3538",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-410-53e16ac30dd2-b9ada92d828f",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 1,
@@ -76,7 +76,7 @@
       ],
       "report": "reports/pr-410-53e16ac30dd2-b9ada92d828f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49005093934",
-      "updatedAt": "2026-12-12T19:50:28.662Z",
+      "updatedAt": "2026-12-12T19:50:35.256Z",
       "commentId": 7658148006,
       "needsResume": true
     },

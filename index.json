@@ -15,6 +15,23 @@
       "title": "Summit T5: characteristic-divides RS list-size dichotomy, exact two values with epsilon sign and char-2 empty-list cliff",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1200",
+        "problem": "pq-theory",
+        "returned_points": "240",
+        "total_award_budgets": "81125",
+        "total_awarded": "80825",
+        "total_impact_points": "3074",
+        "total_initial_points": "77751",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "13151",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-435-0846be7f612c-166b2b9d8ec3.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T22:15:02.292Z",
+      "updatedAt": "2026-12-12T22:15:07.052Z",
       "commentId": 7660639089,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-434-a6aac1f16478-ba7e8f693ffd",

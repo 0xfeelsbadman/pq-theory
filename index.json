@@ -20,7 +20,38 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-420-5984b990184c-d4a9bf0ebea4",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-92-c3036d38492c-226234d37f41",
+            "points": "15",
+            "reason_excerpt": "The three-round lower bound 32 is applied to the first three states, forcing the last two weights to sum to at most 16 under the contradiction hypothesis. This supplies a concrete quantitative hypothesis used throughout the downstream case analysis. Credit is for useful formal infrastructure, not discovery of the known bound or separate credit for its bridge in another record.",
+            "reason_hash": "64e311b39a7fb46cf2f660c3753ca39f93786b4809e12eb3030856714f8f580f"
+          },
+          {
+            "band": 1,
+            "id": "pr-140-d777f971c78a-0b5b5824db6b",
+            "points": "15",
+            "reason_excerpt": "Distinct from its bridge to the three-round bound, the reused outside_weight estimate makes the non-kernel ending weigh at least 18, contradicting the downstream upper bound 16. Its row and slice framework also supports the remaining analysis. This merits modest infrastructure credit; theorem occurrence and the repackaged three-round bound receive no additional credit.",
+            "reason_hash": "36c8cb263afed25074756c858a1d9b247ab213b8e102bc34774ee248585147e6"
+          },
+          {
+            "band": 1,
+            "id": "pr-292-f2a764b4411f-9484c355db23",
+            "points": "15",
+            "reason_excerpt": "The downstream proof applies chargeN over four columns in the four-affected-slice case to obtain the required weight lower bound 28. This is a specific mathematical use beyond an import or citation. The bounded evidence supports modest credit for the reusable charging infrastructure, but does not establish unusually difficult replaceability or discovery-level impact.",
+            "reason_hash": "6d512992e3ccc8a967094e246e584fbea8afae4cdee1152a5bebf89b5edd1252"
+          }
+        ],
+        "reason": "Each award rests on a distinct mathematical function: the initial quantitative restriction, the non-kernel exclusion and slice framework, and the four-column charging estimate. Shared dependency chains, bridge wrappers and mere occurrence of earlier four-round theorems are not credited again. The bounded evidence supports useful infrastructure reuse, but not a sufficiently demonstrated case for higher bands. Three bands allocate 45 points from the existing reserve, without changing the upfront payout, increasing the fixed budget or propagating credit recursively."
+      },
       "dependencies": [
         "pr-92-c3036d38492c-226234d37f41",
         "pr-140-d777f971c78a-0b5b5824db6b",
@@ -28,7 +59,7 @@
       ],
       "report": "reports/pr-420-5984b990184c-d4a9bf0ebea4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T21:41:00.487Z",
+      "updatedAt": "2026-12-12T21:41:05.020Z",
       "commentId": 7659595122,
       "needsResume": true
     },

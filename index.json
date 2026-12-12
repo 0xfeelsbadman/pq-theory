@@ -15,6 +15,23 @@
       "title": "Sharp r-of-k preimage recording and a one-slot stability gap for domain-restricted compressed phase batches",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "19862",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "20179",
+        "problem": "pq-theory",
+        "returned_points": "3682",
+        "total_award_budgets": "64700",
+        "total_awarded": "64465",
+        "total_impact_points": "2481",
+        "total_initial_points": "61984",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "10524",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-315-954e8c7c7f6f-17fd8b2284a0.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48922898140",
-      "updatedAt": "2026-12-12T13:05:17.670Z",
+      "updatedAt": "2026-12-12T13:05:22.415Z",
       "commentId": 7651824361,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-316-bdc4ac9d338a-5d2a51b041fb",

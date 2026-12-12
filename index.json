@@ -15,6 +15,23 @@
       "title": "Summit T5: BaseFold 2-to-1 RS folding correlated agreement, multilinear encoding equivalence, and coupled Sumcheck soundness",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "375",
+        "problem": "pq-theory",
+        "returned_points": "75",
+        "total_award_budgets": "73800",
+        "total_awarded": "73500",
+        "total_impact_points": "2894",
+        "total_initial_points": "70606",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "11866",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-160-7e8a52d16dd2-4087defc4440.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48987057405",
-      "updatedAt": "2026-12-12T18:23:26.974Z",
+      "updatedAt": "2026-12-12T18:23:32.190Z",
       "commentId": 7657055664,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-403-eb912448e609-f876660abda4",

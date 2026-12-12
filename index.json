@@ -15,6 +15,23 @@
       "title": "Summit T1: a q-query QROM program cannot tell a random oracle from any (2q+k)-wise uniform family; random polynomials of degree < k are k-wise uniform",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "1765",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1889",
+        "problem": "pq-theory",
+        "returned_points": "205",
+        "total_award_budgets": "72550",
+        "total_awarded": "72315",
+        "total_impact_points": "2894",
+        "total_initial_points": "69421",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "11681",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-401-c49ac1632136-cdc8b145b0ee.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48984751087",
-      "updatedAt": "2026-12-12T17:33:37.754Z",
+      "updatedAt": "2026-12-12T17:33:43.097Z",
       "commentId": 7656207181,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-396-8d52e7369f46-d62ca3a81880",

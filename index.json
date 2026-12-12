@@ -15,13 +15,30 @@
       "title": "Summit T5 exact Welch-Berlekamp key-equation agreement budget: k+e agreements force N = E*f, k+e-1 do not, sharp at n = k+2e with e+1 errors",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1525",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1525",
+        "problem": "pq-theory",
+        "returned_points": "305",
+        "total_award_budgets": "78275",
+        "total_awarded": "77975",
+        "total_impact_points": "3029",
+        "total_initial_points": "74946",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "12626",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-421-804bb1849fa2-ec3ef6efde51.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T21:15:11.131Z",
+      "updatedAt": "2026-12-12T21:15:17.212Z",
       "commentId": 7659524017,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-307-b07b9a8c3932-637051fd9f46",

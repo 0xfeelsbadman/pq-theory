@@ -15,13 +15,30 @@
       "title": "Summit T5.2/T5.4: RS(16,3) over GF(16) exact list 21 at agreement 5 below Johnson (25<32), agreement-6 list empty",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-theory",
+        "returned_points": "0",
+        "total_award_budgets": "75925",
+        "total_awarded": "75625",
+        "total_impact_points": "3029",
+        "total_initial_points": "72596",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "12156",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-411-5959cd15d7ea-adde939e2b18.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49005093934",
-      "updatedAt": "2026-12-12T20:02:05.346Z",
+      "updatedAt": "2026-12-12T20:02:13.164Z",
       "commentId": 7658128502,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-365-927dc3b61a5b-c09f258878f7",

@@ -15,6 +15,23 @@
       "title": "Exact two-decoder query-subset budget for Reed-Solomon proximity tests: overlap correction, sharp phase at s=k",
       "status": "credited",
       "points": "900",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1050",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1050",
+        "problem": "pq-theory",
+        "returned_points": "210",
+        "total_award_budgets": "68850",
+        "total_awarded": "68615",
+        "total_impact_points": "2721",
+        "total_initial_points": "65894",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "11114",
+        "transferable": false
+      },
       "awardBudget": "900",
       "initialPaid": "720",
       "impactReserve": "180",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-363-728fa5448535-1fc0e2f23543.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48925035299",
-      "updatedAt": "2026-12-12T14:12:04.915Z",
+      "updatedAt": "2026-12-12T14:12:11.324Z",
       "commentId": 7652760003,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-368-657158c92e56-d0d469df42f8",

@@ -15,6 +15,23 @@
       "title": "T1.5: Adaptive strong unforgeability of binary WOTS+C with a single-round sponge in the bidirectional QRPM",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "1365",
+        "initial_points": "12648",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14013",
+        "problem": "pq-theory",
+        "returned_points": "1888",
+        "total_award_budgets": "70175",
+        "total_awarded": "69940",
+        "total_impact_points": "2721",
+        "total_initial_points": "67219",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "11379",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-364-ac58e38004b3-3553d037bb86.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48984748057",
-      "updatedAt": "2026-12-12T16:26:03.192Z",
+      "updatedAt": "2026-12-12T16:26:08.077Z",
       "commentId": 7652757600,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-372-fac56f83e1c3-59b189ff64ae",

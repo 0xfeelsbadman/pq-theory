@@ -15,6 +15,23 @@
       "title": "Sharp Davies-Meyer preimage concentration after coherent answer projection in a fresh compressed batch",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "20087",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "20404",
+        "problem": "pq-theory",
+        "returned_points": "3727",
+        "total_award_budgets": "73250",
+        "total_awarded": "73015",
+        "total_impact_points": "2894",
+        "total_initial_points": "70121",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "11821",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-313-779871cf40fc-cf4d346e3cb3.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48987057405",
-      "updatedAt": "2026-12-12T18:08:51.916Z",
+      "updatedAt": "2026-12-12T18:08:57.714Z",
       "commentId": 7654077641,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-403-eb912448e609-f876660abda4",

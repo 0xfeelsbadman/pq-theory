@@ -15,6 +15,23 @@
       "title": "Summit T1.5 tightness in q: a q-query QROM forger against one WOTS+C signature with success at least q^2/(128|Y|), in the game of wots_c_qrom_unforgeability",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "124",
+        "initial_points": "2090",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2214",
+        "problem": "pq-theory",
+        "returned_points": "270",
+        "total_award_budgets": "79300",
+        "total_awarded": "78955",
+        "total_impact_points": "3029",
+        "total_initial_points": "75926",
+        "total_note_points": "0",
+        "total_reserved_points": "345",
+        "total_returned_points": "12786",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-424-2301422913d7-1ce9b12abfd4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T21:43:04.631Z",
+      "updatedAt": "2026-12-12T21:43:10.749Z",
       "commentId": 7659871210,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-420-5984b990184c-d4a9bf0ebea4",

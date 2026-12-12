@@ -15,6 +15,23 @@
       "title": "T5: exact factorial moments of RS agreement to any centre (formal)",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1200",
+        "problem": "pq-theory",
+        "returned_points": "240",
+        "total_award_budgets": "66125",
+        "total_awarded": "65890",
+        "total_impact_points": "2481",
+        "total_initial_points": "63409",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "10809",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-357-cf946c3896f8-79ce27d3d45f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48922979446",
-      "updatedAt": "2026-12-12T13:33:28.440Z",
+      "updatedAt": "2026-12-12T13:33:33.370Z",
       "commentId": 7651705442,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-358-08c96a3dae9e-ffbad0c6ea98",

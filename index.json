@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Exact unique-decoding correlated agreement: l*n for curves of every degree and n*|F|^(r-1) for affine spaces of every dimension, at every radius",
       "status": "credited",
-      "points": "960",
+      "points": "1120",
       "walletTotalPoints": {
         "impact_points": "272",
         "initial_points": "2998",
@@ -35,15 +35,15 @@
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "160",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-388-1ff1f3aa5d4d-379d0feea271",
-        "status": "provisional",
+        "status": "settled",
         "budget": 240,
         "band_points": 80,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "80",
+        "returned_points": "160",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-388-1ff1f3aa5d4d-379d0feea271.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48984748057",
-      "updatedAt": "2026-12-12T17:00:36.273Z",
+      "updatedAt": "2026-12-12T17:00:42.250Z",
       "commentId": 7655146771,
       "needsResume": true
     },

@@ -20,14 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-431-251ad9706793-3b0060b88911",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-353-de6548153ce3-ae8bcefa7878",
+            "points": "62",
+            "reason_excerpt": "The proof of part (2) calls curve_steps_past in its body twice. Its part 2.1 supplies the extremal curve with no joint fit and exactly m close seeds on the punctured fibre domain. Its part 1 supplies the upper bound on the padded domain. Its Close and Joint definitions also state the padding lemma and the main theorem. Without it the exact counts could not be extended to every length, and it is not routine infrastructure. Credit stops at band 2 because the padding argument is the new work and the prior record already proved the bound and the attainment at n = mt+1-s.",
+            "reason_hash": "8bbcb62d59dabc310038bebc5694c0959be744acdaa5036121319cc90d21ec93"
+          },
+          {
+            "band": 1,
+            "id": "pr-295-83af5db18b00-40729107addb",
+            "points": "31",
+            "reason_excerpt": "The proof of part (3) uses RSLineAllRadiiTwoPast.result in its body. Part 2.1 gives the extremal line on the punctured fibre domain, and part 1 gives the upper bound on the padded domain. This is real, verified reuse, and the two-steps-past line bound is not trivial. Its role is narrower than #353's: it serves one family (lines two steps past, t >= 3), and the downstream argument treats it as a black box through translation lemmas. The three-band ceiling across all eligible IDs also limits this award to band 1.",
+            "reason_hash": "26dbbdf7ad08ae1bf49a5b0094384fb95fa26c8515db44f9f14ae6aa7f8db28a"
+          }
+        ],
+        "reason": "Both dependencies were verified as used in the proof body, and both supply the upper bounds and extremal constructions that the padding lemma lifts to every length. They are not citation-only or artificially split. Neither is a case of circular attribution or duplication, and self reuse and cross-identity reuse are treated identically. The downstream padding lemma and its descent argument are the new contribution, so band 3 is not warranted for either dependency. Bands total 3, which is the global ceiling. The remaining reserve returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-353-de6548153ce3-ae8bcefa7878",
         "pr-295-83af5db18b00-40729107addb"
       ],
       "report": "reports/pr-431-251ad9706793-3b0060b88911.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T22:35:40.476Z",
+      "updatedAt": "2026-12-12T22:35:46.172Z",
       "commentId": 7660732455,
       "needsResume": true
     },

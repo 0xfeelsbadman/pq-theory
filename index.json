@@ -15,6 +15,23 @@
       "title": "Summit T5: Reed-Solomon curves at (d,t)=(2,1) two steps past k+(d+2)t<=n: at most 2n close seeds for all n, two-per-coordinate rigidity, attained exactly",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1400",
+        "problem": "pq-theory",
+        "returned_points": "280",
+        "total_award_budgets": "69700",
+        "total_awarded": "69465",
+        "total_impact_points": "2721",
+        "total_initial_points": "66744",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "11284",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-380-bf04b6cb6c6c-e881c8c49ddd.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48977837336",
-      "updatedAt": "2026-12-12T15:54:31.311Z",
+      "updatedAt": "2026-12-12T15:54:37.665Z",
       "commentId": 7654378640,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-381-470119937308-2f0f126d06a5",

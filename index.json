@@ -15,6 +15,23 @@
       "title": "Summit T2: exact Keccak theta-kernel classification: all column parities equal, 2^1281 states, 3200 weight-2 minimizers",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1200",
+        "problem": "pq-theory",
+        "returned_points": "240",
+        "total_award_budgets": "69850",
+        "total_awarded": "69615",
+        "total_impact_points": "2721",
+        "total_initial_points": "66894",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "11314",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-381-470119937308-2f0f126d06a5.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48977837336",
-      "updatedAt": "2026-12-12T16:01:51.126Z",
+      "updatedAt": "2026-12-12T16:01:56.432Z",
       "commentId": 7653980721,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-384-1c9a1752f5c4-56e960263977",

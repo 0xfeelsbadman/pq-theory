@@ -15,6 +15,23 @@
       "title": "T5: RS list lies on one algebraic curve (Sudan m=2 rigidity, formal)",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1675",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1675",
+        "problem": "pq-theory",
+        "returned_points": "335",
+        "total_award_budgets": "69325",
+        "total_awarded": "69090",
+        "total_impact_points": "2721",
+        "total_initial_points": "66369",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "11209",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-368-657158c92e56-d0d469df42f8.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48925035299",
-      "updatedAt": "2026-12-12T14:15:35.792Z",
+      "updatedAt": "2026-12-12T14:15:42.211Z",
       "commentId": 7652782481,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-363-728fa5448535-1fc0e2f23543",

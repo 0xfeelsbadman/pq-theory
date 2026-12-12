@@ -20,11 +20,20 @@
       "impactReserve": "95",
       "reserveReturned": "95",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-316-bdc4ac9d338a-5d2a51b041fb",
+        "status": "settled",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "95",
+        "allocations": [],
+        "reason": "No verified direct dependency; the unused reserve returns to the result's contributor."
+      },
       "dependencies": [],
       "report": "reports/pr-316-bdc4ac9d338a-5d2a51b041fb.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48921963045",
-      "updatedAt": "2026-12-12T12:45:50.411Z",
+      "updatedAt": "2026-12-12T12:45:59.099Z",
       "commentId": 7651306093,
       "needsResume": true
     },

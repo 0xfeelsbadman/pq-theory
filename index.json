@@ -15,6 +15,23 @@
       "title": "Summit T1.1 tightness: a q-query QROM collision finder with success at least q^3/(4096|Y|), matching the cubic bound up to a constant",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "62",
+        "initial_points": "1315",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1377",
+        "problem": "pq-theory",
+        "returned_points": "115",
+        "total_award_budgets": "64000",
+        "total_awarded": "63765",
+        "total_impact_points": "2481",
+        "total_initial_points": "61284",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "10384",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-355-6f60178c35c8-b730871f89ba.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48918429599",
-      "updatedAt": "2026-12-12T12:33:14.905Z",
+      "updatedAt": "2026-12-12T12:33:19.442Z",
       "commentId": 7650586505,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-353-de6548153ce3-ae8bcefa7878",

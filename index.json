@@ -15,6 +15,23 @@
       "title": "Exact hypergraph multicollision recording via quotient counts in coherent fresh compressed phase batches",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "20787",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "21104",
+        "problem": "pq-theory",
+        "returned_points": "3867",
+        "total_award_budgets": "77800",
+        "total_awarded": "77500",
+        "total_impact_points": "3029",
+        "total_initial_points": "74471",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "12531",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-308-a05cc103ad7d-5af23daf5eb9.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T21:02:14.660Z",
+      "updatedAt": "2026-12-12T21:02:18.790Z",
       "commentId": 7659553394,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-418-7e0fba71bfa1-eaa0be21cf28",

@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2.4 — Sharp four-round Keccak-f[1600] trail weight of 214 for a two-bit orbital at the second chi input",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-92-c3036d38492c-226234d37f41",
+        "pr-140-d777f971c78a-0b5b5824db6b"
+      ],
       "report": "reports/pr-403-eb912448e609-f876660abda4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48987057405",
-      "updatedAt": "2026-12-12T18:04:48.961Z",
+      "updatedAt": "2026-12-12T18:04:53.741Z",
       "commentId": 7656679067,
       "needsResume": true
     },

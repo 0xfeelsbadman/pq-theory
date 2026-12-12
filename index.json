@@ -15,6 +15,23 @@
       "title": "Sharp first capacity repeat for adaptive sponge absorption with matching compressed records",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "22037",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "22354",
+        "problem": "pq-theory",
+        "returned_points": "4117",
+        "total_award_budgets": "81900",
+        "total_awarded": "81600",
+        "total_impact_points": "3167",
+        "total_initial_points": "78433",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "13213",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-439-dfdc6a23c269-86b90e4c8222.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T22:54:43.715Z",
+      "updatedAt": "2026-12-12T22:54:48.174Z",
       "commentId": 7661113893,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-407-7c415b09ea30-86fe6374caaf",

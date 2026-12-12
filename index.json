@@ -15,6 +15,23 @@
       "title": "Summit T5 — Exact rank of common agreement for rational Reed–Solomon words",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "850",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "850",
+        "problem": "pq-theory",
+        "returned_points": "170",
+        "total_award_budgets": "64925",
+        "total_awarded": "64690",
+        "total_impact_points": "2481",
+        "total_initial_points": "62209",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "10569",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-356-793281c23bb3-64ce2d50bad4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48922979446",
-      "updatedAt": "2026-12-12T13:27:13.843Z",
+      "updatedAt": "2026-12-12T13:27:19.524Z",
       "commentId": 7650482447,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-357-cf946c3896f8-79ce27d3d45f",

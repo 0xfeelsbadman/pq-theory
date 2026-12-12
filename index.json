@@ -15,6 +15,23 @@
       "title": "Reed-Solomon permutation automorphisms on every evaluation set, every dimension: affine for 2 <= k <= n-2, an exact weight criterion at k = n-1",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "pq-theory",
+        "returned_points": "30",
+        "total_award_budgets": "79925",
+        "total_awarded": "79625",
+        "total_impact_points": "3074",
+        "total_initial_points": "76551",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "12911",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-434-a6aac1f16478-ba7e8f693ffd.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T21:58:34.648Z",
+      "updatedAt": "2026-12-12T21:58:39.661Z",
       "commentId": 7660419095,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-305-077f64e80722-e5ebff849bb9",

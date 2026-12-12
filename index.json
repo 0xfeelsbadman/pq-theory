@@ -13,15 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5 — Exact Lagrange-dual parity-check characterization, 1/|K| soundness, and sharpness for RS codes",
-      "status": "provisional",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-430-4e7ed60a8942-14e40da32409.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T22:25:56.067Z",
+      "updatedAt": "2026-12-12T22:26:00.506Z",
       "commentId": 7660800990,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-423-e2a07edb3c0e-dd251bd4d67d",

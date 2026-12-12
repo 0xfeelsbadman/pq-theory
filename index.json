@@ -20,7 +20,31 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-376-ac3245ad17c1-5f436742db13",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-92-c3036d38492c-226234d37f41",
+            "points": "31",
+            "reason_excerpt": "The eligible excerpt establishes the three-round lower bound, \"32 <= trailWeight a.\" The downstream proof applies this bound through the bridge to obtain wt(a)+wt(b)+wt(c) >= 32, hence wt(d) <= 6 under the contradiction hypothesis. This substantively restricts every subsequent case, rather than merely supplying a citation. Award modest infrastructure impact for the reusable established bound, not discovery credit.",
+            "reason_hash": "30cd3328c8ee7e262e488f234c17f94cd5777736dcd7f491db62a2fd23a1b136"
+          },
+          {
+            "band": 2,
+            "id": "pr-292-f2a764b4411f-9484c355db23",
+            "points": "62",
+            "reason_excerpt": "The eligible excerpt establishes the preceding four-round bound and describes its last-round restriction: \"all bits of lambda(d) except at most one lie in a single row.\" More importantly, the downstream evidence identifies concrete reuse of hyp_few and dens for the exceptional row pattern and chargeN to establish wt(c)+wt(d) >= 31 in the four-affected-slice case. These specialized case-solving ingredients materially support the improvement to 39 and exceed routine infrastructure. Credit is for those reused arguments, not simply the earlier bound's appearance in the proof term.",
+            "reason_hash": "562fdc93f65f3500fdbc433df6869f3264476bdd73cec379f1ec6c6f68280efd"
+          }
+        ],
+        "reason": "Allocate three bands total: 93 points from the existing 95-point reserve, returning 2 points to the downstream contributor without changing the 380-point upfront payout or the fixed 475-point total budget. The remaining eligible record supplies a bridge, parity framework and a genuinely useful one-slice kernel lemma; it is not citation-only. Under the shared ceiling, however, the selected awards prioritize the global three-round reduction and the specialized charging and density arguments. Do not separately reward the bridge for carrying the already credited three-round bound, nor award earlie"
+      },
       "dependencies": [
         "pr-92-c3036d38492c-226234d37f41",
         "pr-140-d777f971c78a-0b5b5824db6b",
@@ -28,7 +52,7 @@
       ],
       "report": "reports/pr-376-ac3245ad17c1-5f436742db13.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48984748057",
-      "updatedAt": "2026-12-12T16:38:02.287Z",
+      "updatedAt": "2026-12-12T16:38:07.979Z",
       "commentId": 7654783250,
       "needsResume": true
     },

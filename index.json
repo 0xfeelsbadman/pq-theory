@@ -15,6 +15,23 @@
       "title": "Sharp distinct-pair difference recording and optimizer rigidity in fresh compressed phase batches",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "21887",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "22204",
+        "problem": "pq-theory",
+        "returned_points": "4087",
+        "total_award_budgets": "81275",
+        "total_awarded": "80975",
+        "total_impact_points": "3074",
+        "total_initial_points": "77901",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "13181",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-304-30dae79eb94a-4bfd59bea066.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T22:22:57.569Z",
+      "updatedAt": "2026-12-12T22:23:01.862Z",
       "commentId": 7660655489,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-430-4e7ed60a8942-14e40da32409",

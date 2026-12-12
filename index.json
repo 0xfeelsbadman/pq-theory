@@ -15,6 +15,23 @@
       "title": "Summit T5 — Exact conflict counts for Reed–Solomon lists on two prescribed supports",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1325",
+        "problem": "pq-theory",
+        "returned_points": "265",
+        "total_award_budgets": "72325",
+        "total_awarded": "72090",
+        "total_impact_points": "2894",
+        "total_initial_points": "69196",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "11636",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-393-00babf65b33a-be537d0e5573.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48984748057",
-      "updatedAt": "2026-12-12T17:03:53.188Z",
+      "updatedAt": "2026-12-12T17:03:58.467Z",
       "commentId": 7655387980,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-388-1ff1f3aa5d4d-379d0feea271",

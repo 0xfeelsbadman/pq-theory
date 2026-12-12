@@ -15,13 +15,30 @@
       "title": "Exact adaptive query budget for Reed-Solomon proximity tests: threshold acceptance and adaptivity cannot beat the subset budget",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1200",
+        "problem": "pq-theory",
+        "returned_points": "240",
+        "total_award_budgets": "72550",
+        "total_awarded": "72315",
+        "total_impact_points": "2894",
+        "total_initial_points": "69421",
+        "total_note_points": "0",
+        "total_reserved_points": "235",
+        "total_returned_points": "11681",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-389-e09f933e960e-3b83e5f2657c.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48984745300",
-      "updatedAt": "2026-12-12T17:43:20.260Z",
+      "updatedAt": "2026-12-12T17:43:26.855Z",
       "commentId": 7656375456,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-398-c1dd9ba14801-13108a99c082",

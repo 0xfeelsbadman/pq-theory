@@ -15,6 +15,23 @@
       "title": "T1: Adaptive strong unforgeability of multi-step WOTS+C and Merkle signatures in the bidirectional QRPM",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "1365",
+        "initial_points": "13598",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14963",
+        "problem": "pq-theory",
+        "returned_points": "2078",
+        "total_award_budgets": "76400",
+        "total_awarded": "76100",
+        "total_impact_points": "3029",
+        "total_initial_points": "73071",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "12251",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-412-05125e61ca26-3d140dc8e088.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49005093934",
-      "updatedAt": "2026-12-12T20:15:05.009Z",
+      "updatedAt": "2026-12-12T20:15:10.674Z",
       "commentId": 7658356221,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-413-3a8293fd486d-45c7cf7890ec",

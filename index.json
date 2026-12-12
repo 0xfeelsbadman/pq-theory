@@ -15,6 +15,23 @@
       "title": "Two-level Merkle root preimage recording in a fresh compressed phase batch: exact equality criterion",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "20937",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "21254",
+        "problem": "pq-theory",
+        "returned_points": "3897",
+        "total_award_budgets": "78425",
+        "total_awarded": "78125",
+        "total_impact_points": "3029",
+        "total_initial_points": "75096",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "12656",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-307-b07b9a8c3932-637051fd9f46.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T21:19:52.808Z",
+      "updatedAt": "2026-12-12T21:19:57.405Z",
       "commentId": 7659802330,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-421-804bb1849fa2-ec3ef6efde51",

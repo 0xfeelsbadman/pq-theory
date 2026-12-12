@@ -15,6 +15,23 @@
       "title": "Summit T5: exact list size C(q,d+1)/q for degree-(d+1) centres of RS[q,d], subset-sum equidistribution phase",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "pq-theory",
+        "returned_points": "45",
+        "total_award_budgets": "77575",
+        "total_awarded": "77275",
+        "total_impact_points": "3029",
+        "total_initial_points": "74246",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "12486",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-419-240e274eb0a8-354aeacb9cfc.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T20:58:07.083Z",
+      "updatedAt": "2026-12-12T20:58:11.751Z",
       "commentId": 7659364925,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-308-a05cc103ad7d-5af23daf5eb9",

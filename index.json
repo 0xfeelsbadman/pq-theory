@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-353-de6548153ce3-ae8bcefa7878",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-293-03f669a2f16e-7493ce9adf4e",
+            "points": "62",
+            "reason_excerpt": "The settled downstream proof uses PR #293 in the proof body, not merely by citation: its Close/Joint/quotWord definitions frame the theorem, joint_of_room is applied in excess_lt, and fibres plus b_vanish, b_natDeg, and poly_eq_of_agree support attain and punctured. This is substantive, non-routine mathematical reuse that supplies the s=1 forcing step and fibre-domain construction, while the downstream record adds the new covering lemma and general s count. The reuse is not artificial, circular, or duplicative, and it is not unusually strong enough for band 3.",
+            "reason_hash": "4204107f0523aef2477b06b34053b015e036f8aedec25e83c54a95ae002b9f31"
+          }
+        ],
+        "reason": "One eligible earlier record is supported by verified proof-body use. PR #293 is used as a mathematical foundation for the downstream theorem's definitions, forcing lemma, and attainment construction, so it earns substantive reuse credit at band 2. No other eligible IDs are listed, and the fixed reserve should not be spent beyond this supported allocation."
+      },
       "dependencies": [
         "pr-293-03f669a2f16e-7493ce9adf4e"
       ],
       "report": "reports/pr-353-de6548153ce3-ae8bcefa7878.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48918429599",
-      "updatedAt": "2026-12-12T12:22:08.839Z",
+      "updatedAt": "2026-12-12T12:22:14.657Z",
       "commentId": 7649153525,
       "needsResume": true
     },

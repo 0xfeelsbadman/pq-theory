@@ -36,13 +36,13 @@
       "initialPaid": "180",
       "impactReserve": "45",
       "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-420-5984b990184c-d4a9bf0ebea4",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
+        "paid_points": "45",
         "returned_points": "0",
         "allocations": [
           {
@@ -76,7 +76,7 @@
       ],
       "report": "reports/pr-420-5984b990184c-d4a9bf0ebea4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T21:46:15.475Z",
+      "updatedAt": "2026-12-12T21:46:21.600Z",
       "commentId": 7659595122,
       "needsResume": true
     },

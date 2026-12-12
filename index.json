@@ -20,7 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-410-53e16ac30dd2-b9ada92d828f",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-83-45bfd9ce105c-7eb78ae151b0",
+            "points": "31",
+            "reason_excerpt": "The proof body uses #83's fold-domain framework: the isFoldDomain, polyDecomp, polyLift and polyFold definitions, close_of_lift in ud_sharp, decomp_unique in decomp_foldWord, and fibre_card_of_card in fri_fields. The downstream theorem is stated in this setting and could not be formulated without it. The reuse is useful but mostly known infrastructure. ud_sharp follows #83's ud argument with a different curve theorem swapped in, so the framework is not itself the new discovery. That makes it band 1.",
+            "reason_hash": "a99aefcdcb505a29bbe130b28fd0ebd52a0599e9902e2da0df2f95cdee1e4ee4"
+          },
+          {
+            "band": 1,
+            "id": "pr-358-08c96a3dae9e-ffbad0c6ea98",
+            "points": "31",
+            "reason_excerpt": "ud_sharp applies rs_unique_decoding_sharp_curve_ca directly to the components of f on D'. This supplies the improved threshold l*|D'| in place of l*(|D'|+e), which is the upper bound of the result. card_roots_le_natDegree_finset is also used in fri_fields. The use is real and not replaceable without reproving the sharp curve theorem. It is a single black-box application of a known theorem, and the folding-specific reduction is the downstream author's own work. That is useful reuse but not beyond routine, so band 1.",
+            "reason_hash": "c500e7f2d96cba686fc94d8b43c1791a2296f35a325182ca9f28acdf78c6dc89"
+          },
+          {
+            "band": 1,
+            "id": "pr-388-1ff1f3aa5d4d-379d0feea271",
+            "points": "31",
+            "reason_excerpt": "fold_attain uses #388's attain lemma, exWord and quotH. They supply the extremal curve whose seeds are close without a joint fit, and the downstream proof realizes that curve as the components of one word on an FRI fold domain. The use is necessary and non-trivial. The downstream contribution is still substantial, namely foldWord, decomp_foldWord and the FRI field construction. The reuse is a repackaging of an existing extremal family rather than a deeper reuse of its methods, so band 1.",
+            "reason_hash": "786c66b90cfec3fa8d36649c85c7e332c9c20e58feb6e57800d769f602f4cb29"
+          }
+        ],
+        "reason": "All three dependencies have verified proof-body use and non-artificial, non-circular reuse. Each is a genuine and not cheaply replaceable ingredient: the folding framework, the sharp curve threshold, and the extremal curve. The downstream novelty lies in combining them and in the new folding-specific constructions: ud_sharp, foldWord, fold_attain and fri_fields. Each dependency therefore earns a modest band 1, for a total of 3 bands within the global ceiling. None reaches band 2 because the reuse is mostly direct application of known results."
+      },
       "dependencies": [
         "pr-83-45bfd9ce105c-7eb78ae151b0",
         "pr-358-08c96a3dae9e-ffbad0c6ea98",
@@ -28,7 +59,7 @@
       ],
       "report": "reports/pr-410-53e16ac30dd2-b9ada92d828f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49002060569",
-      "updatedAt": "2026-12-12T19:45:41.757Z",
+      "updatedAt": "2026-12-12T19:45:49.462Z",
       "commentId": 7658148006,
       "needsResume": true
     },

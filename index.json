@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T2.4 — Sharp four-round Keccak-f[1600] trail weight of 214 for a two-bit orbital at the second chi input",
       "status": "credited",
-      "points": "260",
+      "points": "283",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "260",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "23",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-403-eb912448e609-f876660abda4",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "42",
+        "returned_points": "23",
         "allocations": [
           {
             "band": 1,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-403-eb912448e609-f876660abda4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/48987057405",
-      "updatedAt": "2026-12-12T18:25:02.100Z",
+      "updatedAt": "2026-12-12T18:25:07.916Z",
       "commentId": 7656679067,
       "needsResume": true
     },

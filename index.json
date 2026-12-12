@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Padding Reed-Solomon correlated-agreement configurations: exact close-seed counts at every length for curves s steps past and lines two steps past",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "414",
         "initial_points": "3920",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-431-251ad9706793-3b0060b88911",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-431-251ad9706793-3b0060b88911.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023029118",
-      "updatedAt": "2026-12-12T22:46:47.025Z",
+      "updatedAt": "2026-12-12T22:46:53.838Z",
       "commentId": 7660732455,
       "needsResume": true
     },

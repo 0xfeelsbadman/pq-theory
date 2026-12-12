@@ -15,6 +15,23 @@
       "title": "Summit T5.1 — Sharp FRI m-to-1 coset-folding correlated agreement and exact (m-1) bad-challenge sets",
       "status": "credited",
       "points": "900",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1200",
+        "problem": "pq-theory",
+        "returned_points": "240",
+        "total_award_budgets": "83925",
+        "total_awarded": "83625",
+        "total_impact_points": "3167",
+        "total_initial_points": "80458",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "13618",
+        "transferable": false
+      },
       "awardBudget": "900",
       "initialPaid": "720",
       "impactReserve": "180",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-444-bdc903b51c45-af90d30ac6f7.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-12T23:50:25.410Z",
+      "updatedAt": "2026-12-12T23:50:30.331Z",
       "commentId": 7662076426,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-438-4b3ea1db56f5-ab2155b9db04",

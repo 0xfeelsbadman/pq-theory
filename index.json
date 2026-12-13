@@ -15,6 +15,23 @@
       "title": "Summit T5 total-degree grid zero budget: min(nm,d max(n,m)) zeros on A x B, exact in both orientations, phase at d=min(n,m)",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2495",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2495",
+        "problem": "pq-theory",
+        "returned_points": "475",
+        "total_award_budgets": "100400",
+        "total_awarded": "99970",
+        "total_impact_points": "3765",
+        "total_initial_points": "96205",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "16185",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-497-df628a2a56c1-8d249e12e936.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49113162125",
-      "updatedAt": "2026-12-13T13:17:02.444Z",
+      "updatedAt": "2026-12-13T13:17:06.224Z",
       "commentId": 7670068904,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-538-18988b64c0c7-70824ab27c6e",

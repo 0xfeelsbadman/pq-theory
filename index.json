@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T5: RS curves at radius one, every redundancy r: at most max(2d, floor(d/(r-1))n + d mod (r-1)) close seeds, exact; #353's 2s <= d+1 is necessary",
       "status": "credited",
-      "points": "380",
+      "points": "413",
       "walletTotalPoints": {
         "impact_points": "518",
         "initial_points": "5870",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "33",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-452-42030f749a27-ee73a6bd590f",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "62",
+        "returned_points": "33",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-452-42030f749a27-ee73a6bd590f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T00:51:39.788Z",
+      "updatedAt": "2026-12-13T00:51:46.104Z",
       "commentId": 7662624671,
       "needsResume": true
     },

@@ -15,6 +15,23 @@
       "title": "Summit T5 exact Guruswami-Sudan multiplicity interpolation budget: coefficient count vs tri(m)n, agreement threshold m*t<=D, boundary attained",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1795",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1795",
+        "problem": "pq-theory",
+        "returned_points": "335",
+        "total_award_budgets": "86150",
+        "total_awarded": "85850",
+        "total_impact_points": "3259",
+        "total_initial_points": "82591",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "13971",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-433-f56a90b50d46-bcef6b28e9a4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T00:59:47.365Z",
+      "updatedAt": "2026-12-13T00:59:52.016Z",
       "commentId": 7662980846,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-448-172ae6997d36-a6ee5e23a8f4",

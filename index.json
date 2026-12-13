@@ -15,13 +15,30 @@
       "title": "Summit T5: extension-valued centres are exact erasures for Reed-Solomon list size, list at agreement k is at most C(a,k) and C(a,k) is attained",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "pq-theory",
+        "returned_points": "45",
+        "total_award_budgets": "93925",
+        "total_awarded": "93495",
+        "total_impact_points": "3394",
+        "total_initial_points": "90101",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "15261",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-518-cf58f7902e1e-84ff3ef154f7.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49075734169",
-      "updatedAt": "2026-12-13T06:28:52.987Z",
+      "updatedAt": "2026-12-13T06:28:57.921Z",
       "commentId": 7666599313,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-274-12549413b63a-0501efb89bf6",

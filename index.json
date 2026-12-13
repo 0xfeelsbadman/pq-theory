@@ -15,13 +15,30 @@
       "title": "Summit T5: Gabidulin minimum-weight codewords enumerated exactly: kernel classification and subspace count",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2325",
+        "problem": "pq-theory",
+        "returned_points": "465",
+        "total_award_budgets": "102225",
+        "total_awarded": "101795",
+        "total_impact_points": "3858",
+        "total_initial_points": "97937",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "16457",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-552-c2f33b739de8-2f5d87543bee.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49114872834",
-      "updatedAt": "2026-12-13T13:41:40.546Z",
+      "updatedAt": "2026-12-13T13:41:45.589Z",
       "commentId": 7670523993,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-576-7178b9053949-fe2603bb8aac",

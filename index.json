@@ -15,6 +15,23 @@
       "title": "Summit T5.2: exact maximum Reed-Solomon list size at agreement k-1 is 1+(q-1)C(n,k-1), codeword centres unique extremals, C(n-1,k-2) stability gap",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1925",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1925",
+        "problem": "pq-theory",
+        "returned_points": "385",
+        "total_award_budgets": "96675",
+        "total_awarded": "96245",
+        "total_impact_points": "3634",
+        "total_initial_points": "92611",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "15571",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-524-76d5141979c1-8af7cd0afa41.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49083863412",
-      "updatedAt": "2026-12-13T08:17:45.574Z",
+      "updatedAt": "2026-12-13T08:17:49.613Z",
       "commentId": 7668285642,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-508-53f5acdc0053-95a9549158aa",

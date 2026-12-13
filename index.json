@@ -15,6 +15,23 @@
       "title": "Summit T5: Multiplicity-2 Hermite RS(n,3) deep holes iff three obstructions, trapezoidal rigidity, and census n(n-1)(n+4)/6",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "450",
+        "problem": "pq-theory",
+        "returned_points": "90",
+        "total_award_budgets": "103100",
+        "total_awarded": "102670",
+        "total_impact_points": "3944",
+        "total_initial_points": "98726",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "16546",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-587-b282cb090bdd-cfcc9b8f5221.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49116934218",
-      "updatedAt": "2026-12-13T13:58:59.745Z",
+      "updatedAt": "2026-12-13T13:59:03.894Z",
       "commentId": 7673217447,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-576-7178b9053949-fe2603bb8aac",

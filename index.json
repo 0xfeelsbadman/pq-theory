@@ -15,6 +15,23 @@
       "title": "Summit T5.3/T5.4: antipodal 2-to-1 FRI folding manufactures 3m-8 bad challenges and a sharp m=7 list-collision cliff below Johnson from an agreement-4 word",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "pq-theory",
+        "returned_points": "45",
+        "total_award_budgets": "99600",
+        "total_awarded": "99170",
+        "total_impact_points": "3765",
+        "total_initial_points": "95405",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "16025",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-551-cf0dbe515db1-90f81ba76c4b.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49110196634",
-      "updatedAt": "2026-12-13T12:56:58.178Z",
+      "updatedAt": "2026-12-13T12:57:02.138Z",
       "commentId": 7669007338,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-460-3457a9b5492d-411b5c4a477d",

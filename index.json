@@ -15,6 +15,23 @@
       "title": "Summit T5: RS lines at best distance d in every dimension: d+1 close seeds for k+2t+d <= n, 1+max(d, floor((n-d)/t)) at k+2t+d = n+1, attained",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "623",
+        "initial_points": "6378",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7001",
+        "problem": "pq-theory",
+        "returned_points": "818",
+        "total_award_budgets": "89075",
+        "total_awarded": "88775",
+        "total_impact_points": "3302",
+        "total_initial_points": "85473",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14513",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-483-6b8599e5f125-40b5869fc591.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
-      "updatedAt": "2026-12-13T02:51:52.818Z",
+      "updatedAt": "2026-12-13T02:51:56.524Z",
       "commentId": 7664329441,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-302-757b11b1a14a-de53bdd535cb",

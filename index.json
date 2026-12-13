@@ -20,13 +20,30 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-479-3cd2d5c44a5e-e9f31c4c1727",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-91-ec051af71cca-81056c4c7901",
+            "points": "43",
+            "reason_excerpt": "Concrete proof-body reuse supplies nonzero GM-MDS minors in test_generic, selection and spanning machinery in forbid, and the attaining converse in concrete that establishes failure of list size three. This is meaningful reuse, not a citation or import: these components provide algebraic certificates and the lower bound needed for exact list size four. The reused mathematics is known infrastructure, replaceable by another formal development of the same results, so a modest infrastructure award is appropriate rather than discovery credit.",
+            "reason_hash": "2fa85b95c0b878c4933723c2e8693712d92a2e4cd69d092f32c9835db2a8a1ad"
+          }
+        ],
+        "reason": "Award one band, paying 43 points from the existing 130-point reserve. The evidence supports substantive infrastructure use but does not justify an unusually strong impact award. Treat the selection, matrix, spanning and converse components as one credited dependency, without artificial splitting or duplicate awards. No circular attribution is evident. The remaining 87 reserve points return to the downstream contributor; the 520-point upfront payout and fixed 650-point total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-91-ec051af71cca-81056c4c7901"
       ],
       "report": "reports/pr-479-3cd2d5c44a5e-e9f31c4c1727.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
-      "updatedAt": "2026-12-13T02:42:00.378Z",
+      "updatedAt": "2026-12-13T02:42:03.786Z",
       "commentId": 7664305678,
       "needsResume": true
     },

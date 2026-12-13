@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T5: exact affine product-grid threshold one step past k + 3t <= n: max(t+1, floor(n/t)) * prod_{i!=m}|S_i|, unequal sets",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "575",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-550-1002d9ec2039-7b428b7b7838",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-550-1002d9ec2039-7b428b7b7838.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49123279547",
-      "updatedAt": "2026-12-13T15:10:27.036Z",
+      "updatedAt": "2026-12-13T15:10:32.635Z",
       "commentId": 7671702511,
       "needsResume": true
     },

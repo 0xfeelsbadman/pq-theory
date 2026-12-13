@@ -15,6 +15,23 @@
       "title": "Reed-Solomon lists on polynomial fiber domains: C(M,m) codewords at agreement t*m, beyond the Johnson radius and below capacity, over every field",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1600",
+        "problem": "pq-theory",
+        "returned_points": "320",
+        "total_award_budgets": "116300",
+        "total_awarded": "115775",
+        "total_impact_points": "4321",
+        "total_initial_points": "111454",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "18714",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-627-33101e5a7f1a-ea5e97abbd63.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T18:42:06.765Z",
+      "updatedAt": "2026-12-13T18:42:10.486Z",
       "commentId": 7677013583,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-570-a26fd1e9dcc4-044ad722350a",

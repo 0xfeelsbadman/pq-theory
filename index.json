@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-494-2f5a67ae3c4b-444133b58fc4",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-96-86672f65f9e7-74d28f8af3a5",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: safe_many specializes the earlier mutual correlated-agreement theorem to the two quotient columns, obtaining a challenge set that works simultaneously for every sufficiently large projected support and every specified decoder. The backward induction uses precisely this guarantee to lift the terminal-induced polynomial while preserving all designated support sites. Ordinary existential correlated agreement would not preserve both the support and the chosen decoder, so replacement requires a comparably strong mathematical result rather than routin",
+            "reason_hash": "a9991078e57a4b57c866a49802337faec42d683fc93460d29234ed53efc7f890"
+          }
+        ],
+        "reason": "Award two bands for one directly demonstrated mathematical dependency, without splitting its seed bound, support preservation and decoder lifting into separate awards. The evidence establishes a substantive role in chain extraction, but does not justify unusually strong band3 impact or credit for the downstream construction itself. The allocation transfers 62 points from the existing 95-point reserve; 33 points return to the downstream contributor. The upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-96-86672f65f9e7-74d28f8af3a5"
       ],
       "report": "reports/pr-494-2f5a67ae3c4b-444133b58fc4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040708431",
-      "updatedAt": "2026-12-13T04:46:14.061Z",
+      "updatedAt": "2026-12-13T04:46:17.841Z",
       "commentId": 7665254595,
       "needsResume": true
     },

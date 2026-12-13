@@ -15,6 +15,23 @@
       "title": "Summit T5: Folded RS mutual correlated agreement to one block above overlap, and an exact beyond-Johnson seed maximum",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "1385",
+        "initial_points": "15548",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "16933",
+        "problem": "pq-theory",
+        "returned_points": "2468",
+        "total_award_budgets": "87350",
+        "total_awarded": "87050",
+        "total_impact_points": "3259",
+        "total_initial_points": "83791",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14211",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-463-fb4b46d0ceaa-99e3c3f81a6c.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T01:21:29.587Z",
+      "updatedAt": "2026-12-13T01:21:34.283Z",
       "commentId": 7662811863,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-462-14f3a6482389-60ddd8170d3d",

@@ -15,6 +15,23 @@
       "title": "Summit T2.5: exact transcript law and optimal test for adaptive prefix-tree sponge queries with merging hidden states",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4769",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4769",
+        "problem": "pq-theory",
+        "returned_points": "769",
+        "total_award_budgets": "92225",
+        "total_awarded": "91795",
+        "total_impact_points": "3394",
+        "total_initial_points": "88401",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "14921",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-500-d86092102c79-18701053c3e6.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040708431",
-      "updatedAt": "2026-12-13T04:56:41.869Z",
+      "updatedAt": "2026-12-13T04:56:46.922Z",
       "commentId": 7665528833,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-279-d18dabde6228-17dac64fcda0",

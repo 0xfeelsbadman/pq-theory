@@ -15,13 +15,30 @@
       "title": "Exact adaptive sumcheck soundness for heterogeneous degrees: endpoint saturation and the characteristic-two cutoff",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "22812",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "23129",
+        "problem": "pq-theory",
+        "returned_points": "4272",
+        "total_award_budgets": "87500",
+        "total_awarded": "87200",
+        "total_impact_points": "3259",
+        "total_initial_points": "83941",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14241",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-471-4ebcc3218a4f-21aec28e2bd0.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T01:57:00.725Z",
+      "updatedAt": "2026-12-13T01:57:06.005Z",
       "commentId": 7663827483,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-464-6ef08791cf2d-64ec34b85489",

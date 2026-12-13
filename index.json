@@ -15,6 +15,23 @@
       "title": "Summit T5: exact partial coincidence of two GRS codes: q^(k-d) common codewords, d the rational degree of the multiplier ratio, forced sharing at n=2k-1",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2575",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2575",
+        "problem": "pq-theory",
+        "returned_points": "515",
+        "total_award_budgets": "109200",
+        "total_awarded": "108675",
+        "total_impact_points": "4166",
+        "total_initial_points": "104509",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "17449",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-548-7256768a3b33-ace23949a6c3.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T16:41:11.367Z",
+      "updatedAt": "2026-12-13T16:41:15.781Z",
       "commentId": 7675443150,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-531-f46d07c35d76-fc480ce79847",

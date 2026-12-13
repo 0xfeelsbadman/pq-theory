@@ -15,13 +15,30 @@
       "title": "Summit T5: exact weight distribution and zero-set counts of Reed-Solomon codes on every evaluation set, every finite field, every n and k",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4444",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4444",
+        "problem": "pq-theory",
+        "returned_points": "704",
+        "total_award_budgets": "89750",
+        "total_awarded": "89450",
+        "total_impact_points": "3302",
+        "total_initial_points": "86148",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14648",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-488-2146b1802af3-44f79784ca44.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
-      "updatedAt": "2026-12-13T03:41:28.610Z",
+      "updatedAt": "2026-12-13T03:41:33.034Z",
       "commentId": 7664943767,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-300-3f9a4804cdb5-6bede849a4b6",

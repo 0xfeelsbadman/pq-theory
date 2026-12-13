@@ -15,6 +15,23 @@
       "title": "T2: Sharp Keccak-256 projection gap: 2^768 invisible rate differences, weight 1024 attained by a padded pair",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "1711",
+        "initial_points": "19856",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "21567",
+        "problem": "pq-theory",
+        "returned_points": "2916",
+        "total_award_budgets": "111500",
+        "total_awarded": "111070",
+        "total_impact_points": "4228",
+        "total_initial_points": "106842",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "17942",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-595-1c183738b406-24ae7d983da1.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T17:23:41.310Z",
+      "updatedAt": "2026-12-13T17:23:45.316Z",
       "commentId": 7674500833,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-598-cb2706e9e328-b696c3e06728",

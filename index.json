@@ -15,6 +15,23 @@
       "title": "Summit T2.4: every four-round Keccak-f[1600] differential trail has weight at least 40 (up from 39)",
       "status": "credited",
       "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "983",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "983",
+        "problem": "pq-theory",
+        "returned_points": "23",
+        "total_award_budgets": "98750",
+        "total_awarded": "98320",
+        "total_impact_points": "3765",
+        "total_initial_points": "94555",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "15855",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -53,9 +70,9 @@
       ],
       "report": "reports/pr-542-7124460df057-71a81b25b88b.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49092106088",
-      "updatedAt": "2026-12-13T09:29:24.136Z",
+      "updatedAt": "2026-12-13T09:29:28.097Z",
       "commentId": 7668839029,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-513-8b3e992adf38-86f00e574290",

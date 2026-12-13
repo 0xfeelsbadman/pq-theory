@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-452-42030f749a27-ee73a6bd590f",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 452,
+      "head": "42030f749a273a8336d9b80d9ef33d117915b80e",
+      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T5: RS curves at radius one, every redundancy r: at most max(2d, floor(d/(r-1))n + d mod (r-1)) close seeds, exact; #353's 2s <= d+1 is necessary",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "518",
+        "initial_points": "5870",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6388",
+        "problem": "pq-theory",
+        "returned_points": "690",
+        "total_award_budgets": "85350",
+        "total_awarded": "84955",
+        "total_impact_points": "3197",
+        "total_initial_points": "81758",
+        "total_note_points": "0",
+        "total_reserved_points": "395",
+        "total_returned_points": "13778",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-452-42030f749a27-ee73a6bd590f",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-293-03f669a2f16e-7493ce9adf4e",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse supports both sides of the downstream exact-count result. The downstream local_bound applies joint_of_room to limit seeds whose error sets lie in a small set; attain_comp applies attain to obtain the base curve subsequently composed to achieve q*n+rho close seeds. These are mathematical inputs, not merely citations or definitions. Replacing them would require rebuilding the forcing argument and attaining family. The interpolation and root-counting helpers provide additional, but routine, infrastructure support.",
+            "reason_hash": "bfa02f4182c388b75ade5de9ad816a5a8cfeee6907822d448ed289b5d7a173cf"
+          }
+        ],
+        "reason": "Award two bands for demonstrated reuse beyond routine infrastructure. The eligible excerpt identifies an earlier one-step-past curve-count theorem, while the downstream proof shows its forcing lemma and base construction being extended to every radius-one redundancy. This is a substantive extension, with no demonstrated circular attribution or artificial splitting. No separate credit is given for the dependency-marking wrapper, shared definitions, or standard interpolation and root counting. The downstream padding count and composition argument remain downstream contributions; the evidence doe"
+      },
+      "dependencies": [
+        "pr-293-03f669a2f16e-7493ce9adf4e"
+      ],
+      "report": "reports/pr-452-42030f749a27-ee73a6bd590f.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
+      "updatedAt": "2026-12-13T00:50:42.324Z",
+      "commentId": 7662624671,
+      "needsResume": true
+    },
+    {
       "id": "pr-457-3e7c4e7adf24-b31eaf885261",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -93,70 +157,6 @@
       "updatedAt": "2026-12-13T00:49:11.327Z",
       "commentId": 7662902711,
       "needsResume": false
-    },
-    {
-      "id": "pr-452-42030f749a27-ee73a6bd590f",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 452,
-      "head": "42030f749a273a8336d9b80d9ef33d117915b80e",
-      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T5: RS curves at radius one, every redundancy r: at most max(2d, floor(d/(r-1))n + d mod (r-1)) close seeds, exact; #353's 2s <= d+1 is necessary",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "518",
-        "initial_points": "5870",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "6388",
-        "problem": "pq-theory",
-        "returned_points": "690",
-        "total_award_budgets": "85350",
-        "total_awarded": "84955",
-        "total_impact_points": "3197",
-        "total_initial_points": "81758",
-        "total_note_points": "0",
-        "total_reserved_points": "395",
-        "total_returned_points": "13778",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-452-42030f749a27-ee73a6bd590f",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-293-03f669a2f16e-7493ce9adf4e",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse supports both sides of the downstream exact-count result. The downstream local_bound applies joint_of_room to limit seeds whose error sets lie in a small set; attain_comp applies attain to obtain the base curve subsequently composed to achieve q*n+rho close seeds. These are mathematical inputs, not merely citations or definitions. Replacing them would require rebuilding the forcing argument and attaining family. The interpolation and root-counting helpers provide additional, but routine, infrastructure support.",
-            "reason_hash": "bfa02f4182c388b75ade5de9ad816a5a8cfeee6907822d448ed289b5d7a173cf"
-          }
-        ],
-        "reason": "Award two bands for demonstrated reuse beyond routine infrastructure. The eligible excerpt identifies an earlier one-step-past curve-count theorem, while the downstream proof shows its forcing lemma and base construction being extended to every radius-one redundancy. This is a substantive extension, with no demonstrated circular attribution or artificial splitting. No separate credit is given for the dependency-marking wrapper, shared definitions, or standard interpolation and root counting. The downstream padding count and composition argument remain downstream contributions; the evidence doe"
-      },
-      "dependencies": [
-        "pr-293-03f669a2f16e-7493ce9adf4e"
-      ],
-      "report": "reports/pr-452-42030f749a27-ee73a6bd590f.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T00:47:16.770Z",
-      "commentId": 7662624671,
-      "needsResume": true
     },
     {
       "id": "pr-426-d24c3d254f7b-5e0d67e19531",

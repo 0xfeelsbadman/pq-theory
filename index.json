@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "id": "pr-563-53af79fa26ca-2e648f73ce2d",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 563,
+      "head": "53af79fa26caedde8c07bb300d74149db6f08281",
+      "wallet": "0x2161258CDde4065182C83A6e792b6e5841cCB7B5",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "title": "Submission PR #563",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-563-53af79fa26ca-2e648f73ce2d.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49102580724",
+      "updatedAt": "2026-12-13T11:14:52.712Z",
+      "commentId": 7670391854,
+      "needsResume": true
+    },
+    {
       "id": "pr-551-cf0dbe515db1-90f81ba76c4b",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -127,27 +148,6 @@
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49098239764",
       "updatedAt": "2026-12-13T10:36:26.094Z",
       "commentId": 7670523993,
-      "needsResume": true
-    },
-    {
-      "id": "pr-563-53af79fa26ca-2e648f73ce2d",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 563,
-      "head": "53af79fa26caedde8c07bb300d74149db6f08281",
-      "wallet": "0x2161258CDde4065182C83A6e792b6e5841cCB7B5",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "title": "Submission PR #563",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-563-53af79fa26ca-2e648f73ce2d.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49097326546",
-      "updatedAt": "2026-12-13T10:34:56.916Z",
-      "commentId": 7670391854,
       "needsResume": true
     },
     {

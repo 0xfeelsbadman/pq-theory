@@ -15,13 +15,30 @@
       "title": "Summit T1.5: exact Winternitz checksum incomparability frontier, antichain iff L(w-1) < w^ell",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "550",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "550",
+        "problem": "pq-theory",
+        "returned_points": "110",
+        "total_award_budgets": "89900",
+        "total_awarded": "89600",
+        "total_impact_points": "3302",
+        "total_initial_points": "86298",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14678",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-478-d697eddabd9e-6532b328ae48.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040708431",
-      "updatedAt": "2026-12-13T04:33:31.635Z",
+      "updatedAt": "2026-12-13T04:33:36.210Z",
       "commentId": 7665341861,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-484-2ac6d6843256-5e304ca057c0",

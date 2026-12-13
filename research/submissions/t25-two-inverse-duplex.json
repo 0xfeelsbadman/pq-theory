@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "problem": "pq-theory",
+  "kind": "lemma",
+  "title": "T2.5: exact optimal advantage of a duplex distinguisher with two targeted inverse queries",
+  "claim": "For rate alphabet size r>=2, capacity alphabet size c>=3, N=r*c, consider a duplex game where the first call on H=(u,v) squeezes rate a and the adversary then makes two targeted inverse queries at (a,k1) and (a,k2), k1,k2 distinct and different from v, seeing both full answers. Against an ideal simulator answering inverse queries with independent uniform states, the exact optimal advantage, conditioned on a, is 2*(N*(r-1)+1)/N^2, attained by accepting exactly when exactly one of the two answers equals H. The Lean bundle machine-checks the abstract optimality lemma over cell masses, both cross-multiplied cell-mass sign facts, and the cross-multiplied closed-form identity.",
+  "novelty": "PR 592 (merged) treats ONE targeted inverse query followed by a second absorb; its optimal test and closed form differ. PR 649 (open) treats a labelled first rate with no inverse query. This submission is the two-targeted-inverse-query game: the new step is the exactly-one-hit optimal test, the cell-mass analysis for hit, double-hit, equal-miss and distinct-miss cells, and the exact closed form 2*(N*(r-1)+1)/N^2. It is not a restatement, weakening, parameter sweep or split installment of PR 592: the observation space, optimal rule and advantage formula are all different, and no open or merged pq-theory PR treats two targeted inverse queries (duplicate search 2026-12-14).",
+  "prior_art": [
+    {
+      "reference": "MuncleUscles/pq-theory PR 592, T2.5 one targeted inverse query duplex distinguisher (merged)",
+      "relationship": "Closest prior work and format precedent. It proves the one-inverse-query game; this submission extends the game to two targeted inverse queries with a different optimal test and closed form, and carries the same disclosed compressed cell-model limitation."
+    },
+    {
+      "reference": "MuncleUscles/pq-theory PR 649, T2.5 labelled first rate duplex distinguisher (open)",
+      "relationship": "Adjacent T2.5 sponge distinguisher with no inverse query; different observation model, no overlap with the two-inverse-query advantage proved here."
+    }
+  ],
+  "research_direction": "T2.5 companion sponge and duplex distinguishers on the pq-theory T2 summit ladder",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Derived in session 2026-12-14 from cell-mass counting over the two-inverse-query observation space, verified by brute-force permutation enumeration for (r,c)=(2,3) and (3,3) matching 7/18 and 38/81 for every observed rate, and exact-fraction symbolic mass checks. Duplicate search on 2026-12-14 over pq-theory PRs for duplex inverse, two inverse duplex, exactly one hit duplex and duplex distinguisher returned only PR 592; PR 649 was checked separately and has no inverse query."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/t25-two-inverse-duplex.json",
+    "reproduce": "Run pnp check research/submissions/t25-two-inverse-duplex.json, then hosted pnp preflight PR_NUMBER --wait after opening the PR; locally the Lean 4.36.0 core source compiles standalone with axioms propext, Classical.choice, Quot.sound only."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xde824722D4515661824727D3e457419d95d842A2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "Derived the two-inverse-query cell masses, optimal exactly-one-hit test and closed form; brute-force and symbolic verification; Lean formalization of optimality, sign facts and identity; duplicate and novelty check against PR 592 and PR 649. AI-assisted research under the contributor account."
+  },
+  "limitations": "The Lean bundle machine-checks optimality over abstract cell masses plus the arithmetic sign and identity facts. It does not formalize the permutation-counting derivation of the cell masses or lazy-sampling equivalence to a uniform random permutation; that derivation is in the claim text and was verified by brute force on small parameters, the same disclosed limitation as merged PR 592. The result is an exact advantage in this idealized duplex game only and claims no security bound for Keccak or any deployed sponge construction."
+}

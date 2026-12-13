@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "pr-479-3cd2d5c44a5e-e9f31c4c1727",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 479,
+      "head": "3cd2d5c44a5e0df801800f9cf66416073e8ec98a",
+      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Random Reed-Solomon capacity by coordinate resampling: list size ≤ 8 at radius 640,000 and exact worst-case size 4 throughout 589,825–600,000",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-91-ec051af71cca-81056c4c7901"
+      ],
+      "report": "reports/pr-479-3cd2d5c44a5e-e9f31c4c1727.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
+      "updatedAt": "2026-12-13T02:38:09.620Z",
+      "commentId": 7664305678,
+      "needsResume": true
+    },
+    {
       "id": "pr-303-fe20d421d956-8ded4cc8e704",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -39,31 +64,6 @@
       "updatedAt": "2026-12-13T02:37:47.020Z",
       "commentId": 7664283827,
       "needsResume": false
-    },
-    {
-      "id": "pr-479-3cd2d5c44a5e-e9f31c4c1727",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 479,
-      "head": "3cd2d5c44a5e0df801800f9cf66416073e8ec98a",
-      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Random Reed-Solomon capacity by coordinate resampling: list size ≤ 8 at radius 640,000 and exact worst-case size 4 throughout 589,825–600,000",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-91-ec051af71cca-81056c4c7901"
-      ],
-      "report": "reports/pr-479-3cd2d5c44a5e-e9f31c4c1727.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
-      "updatedAt": "2026-12-13T02:33:49.520Z",
-      "commentId": 7664305678,
-      "needsResume": true
     },
     {
       "id": "pr-475-c4ff2f8831d2-e76dd0e86aeb",

@@ -15,6 +15,23 @@
       "title": "T1.5: Tagged Winternitz chain inversion in the bidirectional QRPM: one query budget and an unavoidable blind term",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "1365",
+        "initial_points": "14898",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "16263",
+        "problem": "pq-theory",
+        "returned_points": "2338",
+        "total_award_budgets": "84575",
+        "total_awarded": "84275",
+        "total_impact_points": "3167",
+        "total_initial_points": "81108",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "13748",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-456-e114db2437c5-e08a3dc9ece7.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T00:14:34.220Z",
+      "updatedAt": "2026-12-13T00:14:38.329Z",
       "commentId": 7662306862,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-455-aec5f24bb1c3-2dfca63e8b51",

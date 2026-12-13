@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-452-42030f749a27-ee73a6bd590f",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-293-03f669a2f16e-7493ce9adf4e",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse supports both sides of the downstream exact-count result. The downstream local_bound applies joint_of_room to limit seeds whose error sets lie in a small set; attain_comp applies attain to obtain the base curve subsequently composed to achieve q*n+rho close seeds. These are mathematical inputs, not merely citations or definitions. Replacing them would require rebuilding the forcing argument and attaining family. The interpolation and root-counting helpers provide additional, but routine, infrastructure support.",
+            "reason_hash": "bfa02f4182c388b75ade5de9ad816a5a8cfeee6907822d448ed289b5d7a173cf"
+          }
+        ],
+        "reason": "Award two bands for demonstrated reuse beyond routine infrastructure. The eligible excerpt identifies an earlier one-step-past curve-count theorem, while the downstream proof shows its forcing lemma and base construction being extended to every radius-one redundancy. This is a substantive extension, with no demonstrated circular attribution or artificial splitting. No separate credit is given for the dependency-marking wrapper, shared definitions, or standard interpolation and root counting. The downstream padding count and composition argument remain downstream contributions; the evidence doe"
+      },
       "dependencies": [
         "pr-293-03f669a2f16e-7493ce9adf4e"
       ],
       "report": "reports/pr-452-42030f749a27-ee73a6bd590f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T00:47:02.962Z",
+      "updatedAt": "2026-12-13T00:47:08.778Z",
       "commentId": 7662624671,
       "needsResume": true
     },

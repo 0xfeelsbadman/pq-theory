@@ -15,6 +15,23 @@
       "title": "Summit T2.5: sharp support-test threshold for long sponge squeezes, least transcript mass (c-1)!(c!)^(r-1)",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5319",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5319",
+        "problem": "pq-theory",
+        "returned_points": "879",
+        "total_award_budgets": "94150",
+        "total_awarded": "93720",
+        "total_impact_points": "3394",
+        "total_initial_points": "90326",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "15306",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-503-2786e37fffb7-294aa1176feb.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49077234958",
-      "updatedAt": "2026-12-13T06:39:26.586Z",
+      "updatedAt": "2026-12-13T06:39:30.277Z",
       "commentId": 7667236599,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-530-f1bb0199cf05-91b9cf422579",

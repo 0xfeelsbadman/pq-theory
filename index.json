@@ -15,13 +15,30 @@
       "title": "Summit T5.2/T5.4: exact shuffle list spectrum of RS(q,3) is {0, 1, q(q-1)/2, q(q-1)}",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-theory",
+        "returned_points": "0",
+        "total_award_budgets": "95350",
+        "total_awarded": "94680",
+        "total_impact_points": "3394",
+        "total_initial_points": "91286",
+        "total_note_points": "0",
+        "total_reserved_points": "670",
+        "total_returned_points": "15306",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-528-85ab875d5f8a-e4fa2e68749e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49077234958",
-      "updatedAt": "2026-12-13T06:48:55.512Z",
+      "updatedAt": "2026-12-13T06:48:59.857Z",
       "commentId": 7667339269,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-519-957aaa51286c-47e7c5ddeda9",

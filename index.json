@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2: seven- and eight-round Keccak-f[1600] differential trails have probability at most 2^-71 and 2^-74 (general 3m+7 and 3m+8 product laws)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-426-d24c3d254f7b-5e0d67e19531.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T00:25:31.244Z",
+      "updatedAt": "2026-12-13T00:25:34.840Z",
       "commentId": 7662416969,
       "needsResume": true
     },

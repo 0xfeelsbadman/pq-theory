@@ -20,13 +20,30 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-576-7178b9053949-fe2603bb8aac",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-239-623a3350c4e1-45630a45858c",
+            "points": "86",
+            "reason_excerpt": "pr-576 uses pr-239 in the proof body, not merely by citation/import: it reuses the upstream Statement.LeanXmss byte-level codec and Keccak bridge equalities as conjuncts (1)-(3), invokes fb_reprogram_fibres_rpow/mixv machinery, and uses pr-239's static base_le stopping-set bound in Phase C2. This is substantive reuse beyond routine infrastructure because it avoids duplicating large formal codec/stopping-set machinery and supplies the fixed-message bound that the adaptive reduction lifts. Band 3 is not justified because pr-576's central contribution is its own adaptive reduction, history-tagged",
+            "reason_hash": "dbe3b0b3096caaddf07cea61c6a712571b204d359b62c30fe8a3dfdc10272131"
+          }
+        ],
+        "reason": "Only one eligible ID has verified proof-body use. The use is concrete and material, but not unusually strong enough for band 3; band 2 reflects substantive reuse beyond replaceable infrastructure."
+      },
       "dependencies": [
         "pr-239-623a3350c4e1-45630a45858c"
       ],
       "report": "reports/pr-576-7178b9053949-fe2603bb8aac.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49116793236",
-      "updatedAt": "2026-12-13T13:51:47.430Z",
+      "updatedAt": "2026-12-13T13:51:51.240Z",
       "commentId": 7671844364,
       "needsResume": true
     },

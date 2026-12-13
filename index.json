@@ -20,14 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-550-1002d9ec2039-7b428b7b7838",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-325-599a75e1b264-5b498a318351",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof adapts this record's equal-grid two-slice architecture to heterogeneous grids and reuses its one-step-past line bound, polynomial-agreement lemmas and fibre-attainment construction as local copies. These supply the threshold constant and sharpness mechanism, not merely the directly invoked non-vacuity witness. Replacing them would require rebuilding substantial mathematical arguments. Credit is for this demonstrated reuse, not for rediscovering the earlier result.",
+            "reason_hash": "c26dbbdc9231399bc547bfe787460a2fd13b717921040809c7bf7cb1eb0663f1"
+          },
+          {
+            "band": 1,
+            "id": "pr-80-be35913b42fa-5988fd9ef119",
+            "points": "31",
+            "reason_excerpt": "Useful but replaceable infrastructure: its smallest-coordinate hyperplane count and slice-injectivity lemma support the unequal-grid counting argument. Its exact threshold theorem also supplies the below-the-step component after conversion to joint-fit form. This is concrete mathematical use, but the counting tools are comparatively elementary and recovering the earlier threshold is not a separate discovery. These uses receive one combined award rather than separate credit for each lemma or restated component.",
+            "reason_hash": "1907613584d4d4bf2b5dff589b4f742de7c625bdb4bbc458c171216eb7afc0df"
+          }
+        ],
+        "reason": "Award three bands total, paying 93 points from the existing 95-point reserve; the remaining 2 points return to the downstream contributor. The 380-point upfront payout and fixed 475-point result budget remain unchanged. The awards distinguish the substantial one-step-past foundation from the more replaceable unequal-grid counting infrastructure. Neither citations nor verified invocation alone warrants credit. Restated results, witnesses and copied lemmas are not counted as separate impacts, and there is no circular or recursive allocation."
+      },
       "dependencies": [
         "pr-325-599a75e1b264-5b498a318351",
         "pr-80-be35913b42fa-5988fd9ef119"
       ],
       "report": "reports/pr-550-1002d9ec2039-7b428b7b7838.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49123041485",
-      "updatedAt": "2026-12-13T15:05:26.673Z",
+      "updatedAt": "2026-12-13T15:05:30.446Z",
       "commentId": 7671702511,
       "needsResume": true
     },

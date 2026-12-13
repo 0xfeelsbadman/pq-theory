@@ -15,13 +15,30 @@
       "title": "Summit T2.5: exact sponge pad10*1 suffix domain-separation dichotomy, collision iff suffixes comparable",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "550",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "550",
+        "problem": "pq-theory",
+        "returned_points": "110",
+        "total_award_budgets": "89075",
+        "total_awarded": "88775",
+        "total_impact_points": "3302",
+        "total_initial_points": "85473",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14513",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-459-5da431ffaa17-340781bdf490.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
-      "updatedAt": "2026-12-13T02:53:09.136Z",
+      "updatedAt": "2026-12-13T02:53:13.588Z",
       "commentId": 7664528903,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-483-6b8599e5f125-40b5869fc591",

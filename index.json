@@ -15,13 +15,30 @@
       "title": "Summit T5 tensor Reed-Solomon grid frontier: bivariate degree (d1,d2) zero budget d1|B|+(|A|-d1)d2 on A x B, equality iff locator product, attained",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2020",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2020",
+        "problem": "pq-theory",
+        "returned_points": "380",
+        "total_award_budgets": "87950",
+        "total_awarded": "87650",
+        "total_impact_points": "3259",
+        "total_initial_points": "84391",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14331",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-475-c4ff2f8831d2-e76dd0e86aeb.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
-      "updatedAt": "2026-12-13T02:28:06.146Z",
+      "updatedAt": "2026-12-13T02:28:10.368Z",
       "commentId": 7664234778,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-482-d138684a8813-12c758c7bc1e",

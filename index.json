@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: heterogeneous tensor RS batching one step past k + 3t <= n: exact threshold prod|S_i|-prod(|S_i|-L), L = max(t+1, floor(n/t))",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-605-1dc9eae9abbc-dd4fc6e19bc4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T17:50:44.279Z",
+      "updatedAt": "2026-12-13T17:50:47.808Z",
       "commentId": 7675596384,
       "needsResume": true
     },

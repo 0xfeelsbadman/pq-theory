@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "id": "pr-599-cc158a968004-82ea989bffa6",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 599,
+      "head": "cc158a9680043fe0bfba2ff3ff41ea23b85ddc98",
+      "wallet": "0xE4077390fc54DE126a64F57aEFDcCDC36646893d",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Reed-Solomon lines five steps past k + 3t <= n: exact close-seed count max(t+1, floor((n-2)/(t-2))) for t >= 9 at every length, two-point core family",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-184-12c087671f93-1e3ab0135408",
+        "pr-295-83af5db18b00-40729107addb",
+        "pr-460-3457a9b5492d-411b5c4a477d"
+      ],
+      "report": "reports/pr-599-cc158a968004-82ea989bffa6.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
+      "updatedAt": "2026-12-13T17:34:14.853Z",
+      "commentId": 7674851589,
+      "needsResume": true
+    },
+    {
       "id": "pr-598-cb2706e9e328-b696c3e06728",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -106,33 +133,6 @@
       "updatedAt": "2026-12-13T17:29:41.260Z",
       "commentId": 7676032629,
       "needsResume": false
-    },
-    {
-      "id": "pr-599-cc158a968004-82ea989bffa6",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 599,
-      "head": "cc158a9680043fe0bfba2ff3ff41ea23b85ddc98",
-      "wallet": "0xE4077390fc54DE126a64F57aEFDcCDC36646893d",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Reed-Solomon lines five steps past k + 3t <= n: exact close-seed count max(t+1, floor((n-2)/(t-2))) for t >= 9 at every length, two-point core family",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-184-12c087671f93-1e3ab0135408",
-        "pr-295-83af5db18b00-40729107addb",
-        "pr-460-3457a9b5492d-411b5c4a477d"
-      ],
-      "report": "reports/pr-599-cc158a968004-82ea989bffa6.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T17:27:42.336Z",
-      "commentId": 7674851589,
-      "needsResume": true
     },
     {
       "id": "pr-595-1c183738b406-24ae7d983da1",

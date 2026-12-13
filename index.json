@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5: bilinear RS batching on unequal grids one step past k + 3t <= n: exact threshold |S1||S2|-(|S1|-L)(|S2|-L), L = max(t+1, floor(n/t))",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-484-2ac6d6843256-5e304ca057c0.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040708431",
-      "updatedAt": "2026-12-13T04:32:13.597Z",
+      "updatedAt": "2026-12-13T04:32:17.441Z",
       "commentId": 7665717349,
       "needsResume": true
     },

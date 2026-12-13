@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Reed-Solomon lines four steps past k + 3t <= n: exact close-seed count max(t+1, floor(n/(t-1))) for t >= 7 at every length, via a Sylvester resultant",
       "status": "credited",
-      "points": "520",
+      "points": "521",
       "walletTotalPoints": {
         "impact_points": "414",
         "initial_points": "4824",
@@ -35,15 +35,15 @@
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "1",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-585-e5173686131a-42ada4a02934",
-        "status": "provisional",
+        "status": "settled",
         "budget": 130,
         "band_points": 43,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "129",
+        "returned_points": "1",
         "allocations": [
           {
             "band": 2,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-585-e5173686131a-42ada4a02934.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49123510431",
-      "updatedAt": "2026-12-13T15:21:28.512Z",
+      "updatedAt": "2026-12-13T15:21:33.662Z",
       "commentId": 7674332923,
       "needsResume": true
     },

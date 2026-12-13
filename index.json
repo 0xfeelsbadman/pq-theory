@@ -20,7 +20,31 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-599-cc158a968004-82ea989bffa6",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-295-83af5db18b00-40729107addb",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse of the rectangular Hankel minimal-kernel theorem: applying it to the (2t - 5) by (t + 1) syndrome pencil supplies a kernel of seed-degree at most three, which initiates the downstream upper-bound argument. This is a specific mathematical reduction beyond definitions or imports. It does not receive credit for the downstream rectangular-minor vanishing, disjointness or counting arguments.",
+            "reason_hash": "05f5a2b0288735404c06d0c27e04398b5e1b8f22db2b398731a870f329a67d6c"
+          },
+          {
+            "band": 1,
+            "id": "pr-184-12c087671f93-1e3ab0135408",
+            "points": "31",
+            "reason_excerpt": "The earlier polynomial-fibre attainment words are concretely reused to construct the downstream extremal family, with each fibre value furnishing a close seed. This supplies useful construction infrastructure rather than a citation-only dependency. The explicit construction is comparatively replaceable; the two-point core extension and its five-step analysis remain downstream contributions.",
+            "reason_hash": "13ebbb7f5816edf77899dcb4d71492c90cbed2587bb9f788864fce1ef9bb2060"
+          }
+        ],
+        "reason": "The verified applications support meaningful reuse, not merely references to selected result theorems. The strongest demonstrated contribution is the Hankel minimal-kernel reduction; the earlier attainment construction merits a smaller award. No separate award is allocated to pr-460-3457a9b5492d-411b5c4a477d: its demonstrated use supplies replaceable domain, padding and dictionary infrastructure, including a reproof of earlier padding machinery, rather than reuse of its three-step upper bound. Under the global three-band ceiling, the two selected uses have stronger attributable impact. Shared "
+      },
       "dependencies": [
         "pr-184-12c087671f93-1e3ab0135408",
         "pr-295-83af5db18b00-40729107addb",
@@ -28,7 +52,7 @@
       ],
       "report": "reports/pr-599-cc158a968004-82ea989bffa6.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T17:39:57.404Z",
+      "updatedAt": "2026-12-13T17:40:01.029Z",
       "commentId": 7674851589,
       "needsResume": true
     },

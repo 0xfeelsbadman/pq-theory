@@ -15,13 +15,30 @@
       "title": "Summit T2: exact Keccak chi-row DDT spectrum 676/176/120/20 with weight-refined transition census",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-theory",
+        "returned_points": "0",
+        "total_award_budgets": "116300",
+        "total_awarded": "115775",
+        "total_impact_points": "4321",
+        "total_initial_points": "111454",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "18714",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-613-c94d75a6d4c2-f810b4af31d1.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T18:43:36.795Z",
+      "updatedAt": "2026-12-13T18:43:41.488Z",
       "commentId": 7677074593,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-627-33101e5a7f1a-ea5e97abbd63",

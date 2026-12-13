@@ -15,13 +15,30 @@
       "title": "Summit T5: degree-capped multilinear exact agreement, nonzero degree-at-most-d multilinear support at least (q-1)^d q^(m-d) and bound attained",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "pq-theory",
+        "returned_points": "45",
+        "total_award_budgets": "95575",
+        "total_awarded": "95145",
+        "total_impact_points": "3634",
+        "total_initial_points": "91511",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "15351",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-526-bfd77192650e-882628d2d992.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49081065391",
-      "updatedAt": "2026-12-13T07:42:35.331Z",
+      "updatedAt": "2026-12-13T07:42:39.816Z",
       "commentId": 7667512112,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-539-75457d378cf1-fd91dbb95f51",

@@ -15,6 +15,23 @@
       "title": "Exact first-rejoin spectrum for two prescribed Merkle leaves under coherent fresh phase queries",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "23412",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "23729",
+        "problem": "pq-theory",
+        "returned_points": "4392",
+        "total_award_budgets": "89900",
+        "total_awarded": "89600",
+        "total_impact_points": "3302",
+        "total_initial_points": "86298",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14678",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-298-5afbee73b821-aa072b5ce061.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040708431",
-      "updatedAt": "2026-12-13T04:28:47.632Z",
+      "updatedAt": "2026-12-13T04:28:51.447Z",
       "commentId": 7665372990,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-478-d697eddabd9e-6532b328ae48",

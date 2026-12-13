@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Reed-Solomon lines three steps past k + 3t <= n: exact close-seed count max(t+1, floor((n-1)/(t-1))) for t >= 5 at every length, sharp at t = 4",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "414",
         "initial_points": "4302",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-460-3457a9b5492d-411b5c4a477d",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-460-3457a9b5492d-411b5c4a477d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49114817695",
-      "updatedAt": "2026-12-13T13:31:08.992Z",
+      "updatedAt": "2026-12-13T13:31:15.041Z",
       "commentId": 7670627691,
       "needsResume": true
     },

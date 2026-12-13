@@ -20,14 +20,38 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-585-e5173686131a-42ada4a02934",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-295-83af5db18b00-40729107addb",
+            "points": "86",
+            "reason_excerpt": "Substantive reuse of the rectangular Hankel minimal-kernel theorem: applied to the (2t-4) by (t+1) syndrome pencil, it supplies the degree-at-most-two kernel that starts the four-steps-past upper-bound argument. This is a specific mathematical input beyond definitions or routine infrastructure, and replacing it would require a substantive kernel-degree argument. The downstream Sylvester-resultant, disjointness and counting steps remain separate contributions; they are not credited here.",
+            "reason_hash": "d883c347c640a37008e10e80c4bd5870f557f904d561f8c539396f167d113be3"
+          },
+          {
+            "band": 1,
+            "id": "pr-293-03f669a2f16e-7493ce9adf4e",
+            "points": "43",
+            "reason_excerpt": "The downstream evidence identifies concrete use of its prime-field fibre-domain theorem to supply domains for the every-length attainment witnesses, with exact-artifact proof-body use independently verified. This is useful but replaceable finite-field infrastructure, not reuse of the earlier curve bound as a new discovery. The downstream sunflower construction and padding are proved separately, so this award is limited to the domain supply.",
+            "reason_hash": "d011930725873d5d3226bf14eeb067207ae6fcd964f923eb69dba3d9a309d50e"
+          }
+        ],
+        "reason": "The two awards recognize distinct mathematical inputs, not citations, imports or identity arrangements. The evidence supports neither artificial splitting nor circular attribution: the kernel theorem supports the upper bound, while fibre domains support attainment. No additional credit is assigned for references to the earlier selected results or for mathematics reproved downstream. Three bands allocate 129 points from the existing 130-point reserve; the remaining 1 point returns to the downstream contributor. The upfront payout and fixed total budget remain unchanged, with no recursive propag"
+      },
       "dependencies": [
         "pr-293-03f669a2f16e-7493ce9adf4e",
         "pr-295-83af5db18b00-40729107addb"
       ],
       "report": "reports/pr-585-e5173686131a-42ada4a02934.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49123279547",
-      "updatedAt": "2026-12-13T15:17:11.957Z",
+      "updatedAt": "2026-12-13T15:17:16.194Z",
       "commentId": 7674332923,
       "needsResume": true
     },

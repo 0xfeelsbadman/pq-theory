@@ -15,6 +15,23 @@
       "title": "Summit T5: exact weight spectrum of dimension-two Reed-Solomon codes, n(q-1) minimum-weight codewords",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "pq-theory",
+        "returned_points": "45",
+        "total_award_budgets": "89750",
+        "total_awarded": "89450",
+        "total_impact_points": "3302",
+        "total_initial_points": "86148",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14648",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-492-a0d84df35808-d50e62c71925.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
-      "updatedAt": "2026-12-13T03:27:25.982Z",
+      "updatedAt": "2026-12-13T03:27:29.167Z",
       "commentId": 7664904836,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-301-98da38b1eb95-b2e0d3704984",

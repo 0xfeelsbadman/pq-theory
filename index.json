@@ -13,13 +13,18 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T2.4: every Keccak-f[1600] differential trail over eight states (seven witnessed transitions) has weight at least 82",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-92-c3036d38492c-226234d37f41",
+        "pr-140-d777f971c78a-0b5b5824db6b",
+        "pr-292-f2a764b4411f-9484c355db23",
+        "pr-420-5984b990184c-d4a9bf0ebea4"
+      ],
       "report": "reports/pr-582-8d626309a347-b8b3c449286f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T16:26:15.503Z",
+      "updatedAt": "2026-12-13T16:26:19.920Z",
       "commentId": 7673605359,
       "needsResume": true
     },

@@ -15,6 +15,23 @@
       "title": "Sharp anchored Reed–Solomon close-seed count in the next redundancy band",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1900",
+        "problem": "pq-theory",
+        "returned_points": "380",
+        "total_award_budgets": "103575",
+        "total_awarded": "103145",
+        "total_impact_points": "3944",
+        "total_initial_points": "99201",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "16641",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-504-b9af0e377c76-4473490654d0.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49118071605",
-      "updatedAt": "2026-12-13T14:16:29.275Z",
+      "updatedAt": "2026-12-13T14:16:33.420Z",
       "commentId": 7667731788,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-559-ad2057d33201-24e52899bf05",

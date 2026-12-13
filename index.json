@@ -15,6 +15,23 @@
       "title": "Summit T5: Punctured power-batching bound and biregular equality for Reed-Solomon curves at every positive unique radius",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "24862",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "25179",
+        "problem": "pq-theory",
+        "returned_points": "4682",
+        "total_award_budgets": "100400",
+        "total_awarded": "99970",
+        "total_impact_points": "3765",
+        "total_initial_points": "96205",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "16185",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-477-8d7cda8871ec-3357259c16a7.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49111450081",
-      "updatedAt": "2026-12-13T13:12:27.553Z",
+      "updatedAt": "2026-12-13T13:12:31.175Z",
       "commentId": 7670137971,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-538-18988b64c0c7-70824ab27c6e",

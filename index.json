@@ -15,13 +15,30 @@
       "title": "Summit T1: exact wise-uniformity threshold of the polynomial family, value tuples at d+1 points are exactly one hyperplane",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1350",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1350",
+        "problem": "pq-theory",
+        "returned_points": "270",
+        "total_award_budgets": "109525",
+        "total_awarded": "109095",
+        "total_impact_points": "4228",
+        "total_initial_points": "104867",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "17547",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-561-5e6e14c58de3-4da7a1a2eadf.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T16:50:48.213Z",
+      "updatedAt": "2026-12-13T16:50:53.376Z",
       "commentId": 7675664382,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-588-e964d510f30a-ba9e30eb7466",

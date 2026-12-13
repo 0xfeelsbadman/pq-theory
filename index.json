@@ -15,6 +15,23 @@
       "title": "Summit T5.2: sharp RS line lists below Johnson: L_t t(t-1) <= n(n-1) at every agreement t, equality at t=p for x^p on F_(p^m)",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5544",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5544",
+        "problem": "pq-theory",
+        "returned_points": "924",
+        "total_award_budgets": "95575",
+        "total_awarded": "95145",
+        "total_impact_points": "3634",
+        "total_initial_points": "91511",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "15351",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-514-2c0b63c45714-90a66bf6510e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49081065391",
-      "updatedAt": "2026-12-13T07:34:49.302Z",
+      "updatedAt": "2026-12-13T07:34:52.488Z",
       "commentId": 7667487740,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-526-bfd77192650e-882628d2d992",

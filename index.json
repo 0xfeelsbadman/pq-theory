@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T5.2/T5.4: Reed-Solomon codes on smooth (FRI) domains have C(s-1,m+1)/s codewords at agreement h*m+2h-1, and proximity gaps fail near capacity",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-596-82ea7cfb5572-f1059e01d2cd.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T17:18:13.498Z",
+      "updatedAt": "2026-12-13T17:18:18.454Z",
       "commentId": 7676032629,
       "needsResume": true
     },

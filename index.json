@@ -15,6 +15,23 @@
       "title": "Summit T5: two GRS codes coincide iff evaluation points differ by a Mobius map (2 <= k <= n-2)",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2325",
+        "problem": "pq-theory",
+        "returned_points": "465",
+        "total_award_budgets": "92700",
+        "total_awarded": "92270",
+        "total_impact_points": "3394",
+        "total_initial_points": "88876",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "15016",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-510-04f0b6296a7b-f49594cfe84f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040708431",
-      "updatedAt": "2026-12-13T05:01:20.282Z",
+      "updatedAt": "2026-12-13T05:01:23.978Z",
       "commentId": 7665715773,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-495-085f324b8694-ef3cbd0ab792",

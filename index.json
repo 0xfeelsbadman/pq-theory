@@ -15,6 +15,23 @@
       "title": "Summit T5 — Exact numerator rank when Reed–Solomon pole and agreement jets collide",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1775",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1775",
+        "problem": "pq-theory",
+        "returned_points": "355",
+        "total_award_budgets": "105475",
+        "total_awarded": "105045",
+        "total_impact_points": "4166",
+        "total_initial_points": "100879",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "16799",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-532-9e2ebcb7f6b0-f8b84475a66d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49124951347",
-      "updatedAt": "2026-12-13T15:37:53.639Z",
+      "updatedAt": "2026-12-13T15:37:59.002Z",
       "commentId": 7673539271,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-586-e9da5db4e255-cf22b50368ec",

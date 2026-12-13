@@ -15,6 +15,23 @@
       "title": "Summit T5.3/T5.4: exact exceptional seeds for the quartic-cubic RS(n,3) line below Johnson — exactly 4n-15 seeds, agreement exactly 4, no joint decoder",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "pq-theory",
+        "returned_points": "30",
+        "total_award_budgets": "96200",
+        "total_awarded": "95770",
+        "total_impact_points": "3634",
+        "total_initial_points": "92136",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "15476",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-545-0708fecb0a15-78370ec7489c.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49083863412",
-      "updatedAt": "2026-12-13T08:07:55.520Z",
+      "updatedAt": "2026-12-13T08:07:59.374Z",
       "commentId": 7668157822,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-268-687717fca70f-7f9f28a5e30c",

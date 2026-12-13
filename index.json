@@ -15,6 +15,23 @@
       "title": "Exact finite-domain multicollision instability and an adaptive compressed-oracle recording bound",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "23037",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "23354",
+        "problem": "pq-theory",
+        "returned_points": "4317",
+        "total_award_budgets": "87725",
+        "total_awarded": "87425",
+        "total_impact_points": "3259",
+        "total_initial_points": "84166",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14286",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-473-a6cfcb41bec1-0105f9e2a14e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
-      "updatedAt": "2026-12-13T02:19:03.963Z",
+      "updatedAt": "2026-12-13T02:19:07.614Z",
       "commentId": 7664020205,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-482-d138684a8813-12c758c7bc1e",

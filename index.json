@@ -15,6 +15,23 @@
       "title": "Summit T5: Extended RS(n,2) deep holes iff distinct shifted values and no collinear triple, nearest list exactly n(n+1)/2",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1350",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1350",
+        "problem": "pq-theory",
+        "returned_points": "270",
+        "total_award_budgets": "98750",
+        "total_awarded": "98320",
+        "total_impact_points": "3765",
+        "total_initial_points": "94555",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "15855",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-549-f22045021e70-480381a3defa.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49092106088",
-      "updatedAt": "2026-12-13T09:29:55.110Z",
+      "updatedAt": "2026-12-13T09:29:58.632Z",
       "commentId": 7668882999,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-542-7124460df057-71a81b25b88b",

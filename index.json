@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Summit T1: Adaptive chosen-leaf, chosen-message QROM strong unforgeability of upstream leanXMSS (Statement.LeanXmss) with zero slots loss",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "520",
+      "awardBudget": "650",
+      "initialPaid": "520",
+      "impactReserve": "130",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-239-623a3350c4e1-45630a45858c"
       ],
       "report": "reports/pr-576-7178b9053949-fe2603bb8aac.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49116793236",
-      "updatedAt": "2026-12-13T13:49:56.830Z",
+      "updatedAt": "2026-12-13T13:50:00.688Z",
       "commentId": 7671844364,
       "needsResume": true
     },

@@ -15,13 +15,30 @@
       "title": "Summit T2: exact integral census of the Keccak chi row, sharp cube-dimension threshold 3",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-theory",
+        "returned_points": "0",
+        "total_award_budgets": "93600",
+        "total_awarded": "93170",
+        "total_impact_points": "3394",
+        "total_initial_points": "89776",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "15196",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-522-e182ae2cd8c9-b0cd5f5bbccf.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49073553634",
-      "updatedAt": "2026-12-13T06:03:03.164Z",
+      "updatedAt": "2026-12-13T06:03:08.218Z",
       "commentId": 7666969767,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-277-4ac1c5d7a0f2-b98d32210ae6",

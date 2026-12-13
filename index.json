@@ -20,13 +20,30 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-540-179c8a397d0d-0798506d0ff3",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-479-3cd2d5c44a5e-e9f31c4c1727",
+            "points": "86",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure. The eligible excerpt guarantees list-size bounds 'for every received word' outside one exceptional set, simultaneously across the stated list sizes. The downstream proof applies this guarantee at K = k + (L+2)d: denominator clearing and a separating projection turn L+1 inequivalent rational pencils into distinct scalar polynomials at one common center, contradicting that bound. Its uniformity supports mask-dependent centers and decoders, and its quantitative exceptional-set estimate supplies the good-domain probability. Replacing it requires a c",
+            "reason_hash": "c22618b00c4f5d01dea2d2810a23ff95fff85847b38a3f50f3ed2fa8efe0786e"
+          }
+        ],
+        "reason": "Award two bands for the demonstrated quantitative packing input. The downstream rational-pencil argument, degree descent, resampling and witnesses remain separate contributions; the evidence does not establish unusually strong dependency impact warranting band3. No artificial splitting, circular attribution or duplicate allocation is evidenced. Two bands transfer 86 points from the existing 130-point reserve; the remaining 44 return to the downstream contributor. The 520-point upfront payout is unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-479-3cd2d5c44a5e-e9f31c4c1727"
       ],
       "report": "reports/pr-540-179c8a397d0d-0798506d0ff3.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49086758775",
-      "updatedAt": "2026-12-13T08:30:16.925Z",
+      "updatedAt": "2026-12-13T08:30:21.205Z",
       "commentId": 7668425871,
       "needsResume": true
     },

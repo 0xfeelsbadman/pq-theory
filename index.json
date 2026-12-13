@@ -15,13 +15,30 @@
       "title": "Exact adaptive fresh-cell hypergraph collision and claw recording with coherent workspace mixing",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "22512",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "22829",
+        "problem": "pq-theory",
+        "returned_points": "4212",
+        "total_award_budgets": "83925",
+        "total_awarded": "83625",
+        "total_impact_points": "3167",
+        "total_initial_points": "80458",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "13618",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-455-aec5f24bb1c3-2dfca63e8b51.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T00:02:07.725Z",
+      "updatedAt": "2026-12-13T00:02:13.983Z",
       "commentId": 7662178919,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-454-2249bff16058-0f3be4f32dfb",

@@ -15,13 +15,30 @@
       "title": "T5: Exact Reed-Solomon dual distance k+1 with complete minimum-support classification (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-theory",
+        "returned_points": "0",
+        "total_award_budgets": "83925",
+        "total_awarded": "83625",
+        "total_impact_points": "3167",
+        "total_initial_points": "80458",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "13618",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-454-2249bff16058-0f3be4f32dfb.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-12T23:59:54.106Z",
+      "updatedAt": "2026-12-13T00:00:09.520Z",
       "commentId": 7662053141,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-449-9861217c3853-78bc6b99ce93",

@@ -15,6 +15,23 @@
       "title": "Summit T5.2: middle radius 3r=2(n-k)+1 list-three dichotomy, three close codewords exist iff k>=2",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1850",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1850",
+        "problem": "pq-theory",
+        "returned_points": "370",
+        "total_award_budgets": "86000",
+        "total_awarded": "85605",
+        "total_impact_points": "3197",
+        "total_initial_points": "82408",
+        "total_note_points": "0",
+        "total_reserved_points": "395",
+        "total_returned_points": "13908",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-447-e18d77b5d297-a3c3e3aad43f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T00:49:06.702Z",
+      "updatedAt": "2026-12-13T00:49:11.327Z",
       "commentId": 7662902711,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-452-42030f749a27-ee73a6bd590f",

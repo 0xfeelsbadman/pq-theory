@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "pr-605-1dc9eae9abbc-dd4fc6e19bc4",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 605,
+      "head": "1dc9eae9abbcb07e6c2abe8a61e48bc073b694fc",
+      "wallet": "0x7938801e593FFfab846179728591fcaaAE546fc6",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T5: heterogeneous tensor RS batching one step past k + 3t <= n: exact threshold prod|S_i|-prod(|S_i|-L), L = max(t+1, floor(n/t))",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-352-ca5fe288958e-ff60d64a720a"
+      ],
+      "report": "reports/pr-605-1dc9eae9abbc-dd4fc6e19bc4.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
+      "updatedAt": "2026-12-13T17:49:34.253Z",
+      "commentId": 7675596384,
+      "needsResume": true
+    },
+    {
       "id": "pr-604-053fefa49509-cdd7b741f61c",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -201,31 +226,6 @@
       "updatedAt": "2026-12-13T17:45:47.669Z",
       "commentId": 7674851589,
       "needsResume": false
-    },
-    {
-      "id": "pr-605-1dc9eae9abbc-dd4fc6e19bc4",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 605,
-      "head": "1dc9eae9abbcb07e6c2abe8a61e48bc073b694fc",
-      "wallet": "0x7938801e593FFfab846179728591fcaaAE546fc6",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T5: heterogeneous tensor RS batching one step past k + 3t <= n: exact threshold prod|S_i|-prod(|S_i|-L), L = max(t+1, floor(n/t))",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-352-ca5fe288958e-ff60d64a720a"
-      ],
-      "report": "reports/pr-605-1dc9eae9abbc-dd4fc6e19bc4.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T17:44:32.958Z",
-      "commentId": 7675596384,
-      "needsResume": true
     },
     {
       "id": "pr-598-cb2706e9e328-b696c3e06728",

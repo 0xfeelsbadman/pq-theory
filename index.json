@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Beyond Johnson on random scalar Reed–Solomon codes: polynomial-mask mutual agreement and a sharp 107-query cutoff",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-540-179c8a397d0d-0798506d0ff3.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49083863412",
-      "updatedAt": "2026-12-13T08:20:06.087Z",
+      "updatedAt": "2026-12-13T08:20:09.970Z",
       "commentId": 7668425871,
       "needsResume": true
     },

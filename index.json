@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Beyond-Johnson folded RS: exact unbatched pole survival, adaptive batching bounds and a sharp 59-block cutoff",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-463-fb4b46d0ceaa-99e3c3f81a6c",
+        "pr-443-64cc7f02ce06-4620d60b5d54"
+      ],
       "report": "reports/pr-519-957aaa51286c-47e7c5ddeda9.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49077234958",
-      "updatedAt": "2026-12-13T06:40:03.126Z",
+      "updatedAt": "2026-12-13T06:40:06.567Z",
       "commentId": 7667206083,
       "needsResume": true
     },

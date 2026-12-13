@@ -15,6 +15,23 @@
       "title": "Summit T1: Sharp online-announced multicollision recording with a coherent Fourier decoder in the compressed QROM",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "22812",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "23129",
+        "problem": "pq-theory",
+        "returned_points": "4272",
+        "total_award_budgets": "87500",
+        "total_awarded": "87200",
+        "total_impact_points": "3259",
+        "total_initial_points": "83941",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14241",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-436-3c043aaebf03-199307ba7d8d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T01:23:22.923Z",
+      "updatedAt": "2026-12-13T01:23:27.100Z",
       "commentId": 7663352204,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-463-fb4b46d0ceaa-99e3c3f81a6c",

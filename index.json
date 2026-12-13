@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T2: seven Keccak-f[1600] differential trail states weigh at least 76 (up from 71)",
       "status": "credited",
-      "points": "380",
+      "points": "413",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "380",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "33",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-531-f46d07c35d76-fc480ce79847",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "62",
+        "returned_points": "33",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-531-f46d07c35d76-fc480ce79847.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T16:46:24.265Z",
+      "updatedAt": "2026-12-13T16:46:29.204Z",
       "commentId": 7675381720,
       "needsResume": true
     },

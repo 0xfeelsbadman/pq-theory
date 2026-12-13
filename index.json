@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-484-2ac6d6843256-5e304ca057c0",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-352-ca5fe288958e-ff60d64a720a",
+            "points": "30",
+            "reason_excerpt": "Substantive mathematical reuse is demonstrated: the downstream bound applies the earlier artifact's iline twice, first to fit individual slices and then to fit the four-word family, obtaining the sharp line constant L = max(t+1, floor(n/t)). Its fattain construction also supplies the non-joint-fitting fibre family used to attain the bound and demonstrate threshold failure. These are specialized proof ingredients, not merely imports, citations or readily replaceable generic infrastructure. The copied non-vacuity component and shared predicates receive no separate award.",
+            "reason_hash": "9ef8b10751d7df6261119b4e8d19db0f1a6a0eab87cfbb2c629834c83c4cc050"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. The verified proof shows meaningful reuse beyond routine infrastructure, while the downstream unequal-grid counting and survival argument remain distinct contributions. The evidence does not establish unusually strong impact warranting band3. No separate allocations are made for repeated applications or copied components; no circular attribution or duplicate award is established. The remaining 15 reserve points return to the downstream contributor, with the upfront payout unchanged and no additional issuance or recursive p"
+      },
       "dependencies": [
         "pr-352-ca5fe288958e-ff60d64a720a"
       ],
       "report": "reports/pr-484-2ac6d6843256-5e304ca057c0.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040708431",
-      "updatedAt": "2026-12-13T04:40:52.154Z",
+      "updatedAt": "2026-12-13T04:40:56.031Z",
       "commentId": 7665717349,
       "needsResume": true
     },

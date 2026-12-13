@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-531-f46d07c35d76-fc480ce79847",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 531,
+      "head": "f46d07c35d760beebcae0fe64ea421e82498fef8",
+      "wallet": "0x115A0935BAEbf6B0F2A3B6A844A78Ce294C547D8",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T2: seven Keccak-f[1600] differential trail states weigh at least 76 (up from 71)",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "380",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "380",
+        "problem": "pq-theory",
+        "returned_points": "0",
+        "total_award_budgets": "109200",
+        "total_awarded": "108675",
+        "total_impact_points": "4166",
+        "total_initial_points": "104509",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "17449",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-531-f46d07c35d76-fc480ce79847",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
+            "points": "62",
+            "reason_excerpt": "The bounded dependency excerpt establishes the six-state weight bound of 74 under the same independent-witness hypotheses. The downstream proof applies that exact bound to a through f, then adds the terminal state's minimum weight of 2 to obtain 76. This is substantive numerical reuse, not a citation or routine infrastructure: replacing it with the cited earlier seven-state bound of 71 would not establish 76. Band2 is supported; the short terminal-state extension and limited evidence do not justify exceptional band3 impact or separate awards for overlapping ingredients.",
+            "reason_hash": "e7025becab816baa8172edeb57920d45441992544882f0e2b4fe6e567be328c0"
+          }
+        ],
+        "reason": "Allocate two bands, totaling 62 points, from the existing 95-point reserve; return the remaining 33 points to the downstream contributor. The dependency supplies the substantive bound used in the settled result. No additional allocation is supported for duplication, circular attribution, or artificially separated steps. The upfront payout remains unchanged, with no new points or recursive propagation."
+      },
+      "dependencies": [
+        "pr-493-7821c862bc7b-8b0e4b393e76"
+      ],
+      "report": "reports/pr-531-f46d07c35d76-fc480ce79847.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
+      "updatedAt": "2026-12-13T16:45:25.421Z",
+      "commentId": 7675381720,
+      "needsResume": true
+    },
+    {
       "id": "pr-561-5e6e14c58de3-4da7a1a2eadf",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -100,70 +164,6 @@
       "updatedAt": "2026-12-13T16:41:15.781Z",
       "commentId": 7675443150,
       "needsResume": false
-    },
-    {
-      "id": "pr-531-f46d07c35d76-fc480ce79847",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 531,
-      "head": "f46d07c35d760beebcae0fe64ea421e82498fef8",
-      "wallet": "0x115A0935BAEbf6B0F2A3B6A844A78Ce294C547D8",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T2: seven Keccak-f[1600] differential trail states weigh at least 76 (up from 71)",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "380",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "380",
-        "problem": "pq-theory",
-        "returned_points": "0",
-        "total_award_budgets": "109200",
-        "total_awarded": "108675",
-        "total_impact_points": "4166",
-        "total_initial_points": "104509",
-        "total_note_points": "0",
-        "total_reserved_points": "525",
-        "total_returned_points": "17449",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-531-f46d07c35d76-fc480ce79847",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-493-7821c862bc7b-8b0e4b393e76",
-            "points": "62",
-            "reason_excerpt": "The bounded dependency excerpt establishes the six-state weight bound of 74 under the same independent-witness hypotheses. The downstream proof applies that exact bound to a through f, then adds the terminal state's minimum weight of 2 to obtain 76. This is substantive numerical reuse, not a citation or routine infrastructure: replacing it with the cited earlier seven-state bound of 71 would not establish 76. Band2 is supported; the short terminal-state extension and limited evidence do not justify exceptional band3 impact or separate awards for overlapping ingredients.",
-            "reason_hash": "e7025becab816baa8172edeb57920d45441992544882f0e2b4fe6e567be328c0"
-          }
-        ],
-        "reason": "Allocate two bands, totaling 62 points, from the existing 95-point reserve; return the remaining 33 points to the downstream contributor. The dependency supplies the substantive bound used in the settled result. No additional allocation is supported for duplication, circular attribution, or artificially separated steps. The upfront payout remains unchanged, with no new points or recursive propagation."
-      },
-      "dependencies": [
-        "pr-493-7821c862bc7b-8b0e4b393e76"
-      ],
-      "report": "reports/pr-531-f46d07c35d76-fc480ce79847.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T16:40:34.926Z",
-      "commentId": 7675381720,
-      "needsResume": true
     },
     {
       "id": "pr-582-8d626309a347-b8b3c449286f",

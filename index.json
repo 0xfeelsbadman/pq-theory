@@ -15,6 +15,23 @@
       "title": "Summit T2: theta-inverse weight 851 at every position, exact two-bit spectrum with minimum 58 at resonant displacement (3,3)",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1200",
+        "problem": "pq-theory",
+        "returned_points": "240",
+        "total_award_budgets": "102225",
+        "total_awarded": "101795",
+        "total_impact_points": "3858",
+        "total_initial_points": "97937",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "16457",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-557-4ef18fdb507d-ebbd07dc75be.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49116793236",
-      "updatedAt": "2026-12-13T13:45:37.016Z",
+      "updatedAt": "2026-12-13T13:45:40.933Z",
       "commentId": 7669862149,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-587-b282cb090bdd-cfcc9b8f5221",

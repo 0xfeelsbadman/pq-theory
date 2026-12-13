@@ -15,6 +15,23 @@
       "title": "Compressed QROM intermediate budgets: exact fixed-allocation optimum and exponential coherent separation for exact k-edge chain atoms",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2020",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2020",
+        "problem": "pq-theory",
+        "returned_points": "380",
+        "total_award_budgets": "87950",
+        "total_awarded": "87650",
+        "total_impact_points": "3259",
+        "total_initial_points": "84391",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14331",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-482-d138684a8813-12c758c7bc1e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
-      "updatedAt": "2026-12-13T02:20:52.117Z",
+      "updatedAt": "2026-12-13T02:20:55.784Z",
       "commentId": 7664007972,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-473-a6cfcb41bec1-0105f9e2a14e",

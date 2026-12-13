@@ -15,6 +15,23 @@
       "title": "Sharp k-way recording and forced active prefixes in causal fresh compressed phase trees",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "23262",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "23579",
+        "problem": "pq-theory",
+        "returned_points": "4362",
+        "total_award_budgets": "89525",
+        "total_awarded": "89225",
+        "total_impact_points": "3302",
+        "total_initial_points": "85923",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14603",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-301-98da38b1eb95-b2e0d3704984.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
-      "updatedAt": "2026-12-13T03:25:29.874Z",
+      "updatedAt": "2026-12-13T03:25:33.346Z",
       "commentId": 7664827027,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-489-e898db440005-42e1a2d4e8e4",

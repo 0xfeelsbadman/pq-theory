@@ -15,6 +15,23 @@
       "title": "Summit T5.1 — Sharp STIR out-of-domain quotienting, geometric degree-correction soundness, and root-of-unity sharpness",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1425",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1425",
+        "problem": "pq-theory",
+        "returned_points": "285",
+        "total_award_budgets": "86700",
+        "total_awarded": "86400",
+        "total_impact_points": "3259",
+        "total_initial_points": "83141",
+        "total_note_points": "0",
+        "total_reserved_points": "300",
+        "total_returned_points": "14081",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-462-14f3a6482389-60ddd8170d3d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T01:19:41.694Z",
+      "updatedAt": "2026-12-13T01:19:46.944Z",
       "commentId": 7662691193,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-436-3c043aaebf03-199307ba7d8d",

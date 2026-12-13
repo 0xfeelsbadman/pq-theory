@@ -15,6 +15,23 @@
       "title": "Summit T5 — Exact fourth-contact certificate for coupled Reed–Solomon grids",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1625",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1625",
+        "problem": "pq-theory",
+        "returned_points": "325",
+        "total_award_budgets": "104200",
+        "total_awarded": "103770",
+        "total_impact_points": "3944",
+        "total_initial_points": "99826",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "16766",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-533-be47697f15a3-ce60ddfa2200.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49121921771",
-      "updatedAt": "2026-12-13T14:54:36.311Z",
+      "updatedAt": "2026-12-13T14:54:40.012Z",
       "commentId": 7672460551,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-550-1002d9ec2039-7b428b7b7838",

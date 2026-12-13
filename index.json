@@ -20,14 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-460-3457a9b5492d-411b5c4a477d",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-295-83af5db18b00-40729107addb",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: rect_hankel_min_ker is applied to the downstream (2t - 3) × (t + 1) syndrome pencil to obtain a kernel of seed-degree at most two with independent coefficient vectors. This supplies the structural reduction on which the new quadratic-kernel exclusion operates; replacing it would require a substantial mathematical argument. Credit is for this machinery, not definitions or references to the earlier selected theorem. The new exclusion and extremal constructions remain downstream contributions.",
+            "reason_hash": "14892d458f86c1f07b91ff86387ddbef8e628cf3e27d4da9a944a871d70e2a64"
+          },
+          {
+            "band": 1,
+            "id": "pr-293-03f669a2f16e-7493ce9adf4e",
+            "points": "31",
+            "reason_excerpt": "Useful but replaceable infrastructure: its prime-field fibre construction supplies domains with prescribed power-map fibres for the downstream every-length attainment witnesses. This is a concrete construction input, rather than merely a citation to the earlier curve theorem. Its finite-field existence role merits modest infrastructure credit, not discovery credit for the downstream sunflower construction, padding argument or upper bound.",
+            "reason_hash": "0e73d2330b5b78740dbcbab9ef1e673d11a5879e106f02633108112645030311"
+          }
+        ],
+        "reason": "The evidence supports two distinct mathematical uses, without awarding separately for imports, theorem references or duplicated components. The pencil reduction warrants band2; the replaceable fibre-domain infrastructure warrants band1. There is no demonstrated basis for band3 or additional credit through circular attribution or artificial splitting. Three bands total transfer 93 points from the existing 95-point reserve; the remaining 2 points return to the downstream contributor. The upfront payout and fixed total result budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-293-03f669a2f16e-7493ce9adf4e",
         "pr-295-83af5db18b00-40729107addb"
       ],
       "report": "reports/pr-460-3457a9b5492d-411b5c4a477d.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49114658285",
-      "updatedAt": "2026-12-13T13:24:15.333Z",
+      "updatedAt": "2026-12-13T13:24:18.873Z",
       "commentId": 7670627691,
       "needsResume": true
     },

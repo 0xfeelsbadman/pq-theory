@@ -15,13 +15,30 @@
       "title": "Summit T2: exact single-differential output-support spectrum of the Keccak chi row (5/15/11 rows of size 4/8/16)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "pq-theory",
+        "returned_points": "0",
+        "total_award_budgets": "107600",
+        "total_awarded": "107170",
+        "total_impact_points": "4166",
+        "total_initial_points": "103004",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "17224",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-580-168017a4bb15-26a4ecf78c58.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T16:24:41.513Z",
+      "updatedAt": "2026-12-13T16:24:46.591Z",
       "commentId": 7672892353,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-579-babe25a18e8e-90668fe98dc0",

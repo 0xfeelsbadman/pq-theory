@@ -15,13 +15,30 @@
       "title": "Summit T5 total-degree extremal classification: equality iff one-variable locator (n!=m), diagonal witness, saturation",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2325",
+        "problem": "pq-theory",
+        "returned_points": "465",
+        "total_award_budgets": "114850",
+        "total_awarded": "114325",
+        "total_impact_points": "4321",
+        "total_initial_points": "110004",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "18424",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-597-f143a52ab2ea-dc23a998c89b.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49126773324",
-      "updatedAt": "2026-12-13T18:20:53.089Z",
+      "updatedAt": "2026-12-13T18:20:58.128Z",
       "commentId": 7677076872,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-571-234f8ef64055-d1e9d38fa58d",

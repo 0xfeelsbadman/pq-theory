@@ -15,13 +15,30 @@
       "title": "Keccak-f[1600]: nested integrals attain the 320-bit column saturation bound at depths two and three",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "317",
+        "initial_points": "24537",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "24854",
+        "problem": "pq-theory",
+        "returned_points": "4617",
+        "total_award_budgets": "99375",
+        "total_awarded": "98945",
+        "total_impact_points": "3765",
+        "total_initial_points": "95180",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "15980",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-284-512b959a883e-92158f0abbd4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49095004730",
-      "updatedAt": "2026-12-13T09:55:58.511Z",
+      "updatedAt": "2026-12-13T09:56:05.357Z",
       "commentId": 7669174962,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-556-0b701eed7741-b72f20487570",

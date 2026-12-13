@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Random Reed-Solomon capacity by coordinate resampling: list size ≤ 8 at radius 640,000 and exact worst-case size 4 throughout 589,825–600,000",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "520",
+      "awardBudget": "650",
+      "initialPaid": "520",
+      "impactReserve": "130",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-91-ec051af71cca-81056c4c7901"
       ],
       "report": "reports/pr-479-3cd2d5c44a5e-e9f31c4c1727.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49040123041",
-      "updatedAt": "2026-12-13T02:39:39.765Z",
+      "updatedAt": "2026-12-13T02:39:43.337Z",
       "commentId": 7664305678,
       "needsResume": true
     },

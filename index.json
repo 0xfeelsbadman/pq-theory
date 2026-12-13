@@ -15,13 +15,30 @@
       "title": "Summit T5 translated Reed-Solomon codeword agreement tax: nonconstant degree-m word agrees with its shift at most m-1 points, sharp",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2495",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2495",
+        "problem": "pq-theory",
+        "returned_points": "475",
+        "total_award_budgets": "114050",
+        "total_awarded": "113525",
+        "total_impact_points": "4321",
+        "total_initial_points": "109204",
+        "total_note_points": "0",
+        "total_reserved_points": "525",
+        "total_returned_points": "18264",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-611-a8d38e88dc0c-85722bc71dca.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T18:01:50.799Z",
+      "updatedAt": "2026-12-13T18:01:55.922Z",
       "commentId": 7675487386,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-609-02beb42c685b-e3a2e18e164a",

@@ -1,6 +1,78 @@
 {
   "entries": [
     {
+      "id": "pr-426-d24c3d254f7b-5e0d67e19531",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 426,
+      "head": "d24c3d254f7bf4803bc3d5010b9e9b2549b4a77f",
+      "wallet": "0xCD9EF000DfB722CB541477c578F1E854F1d35a4E",
+      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
+      "protocolCommit": "2721681181c33ead8a4f251b5c167d7055a16a0c",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T2: seven- and eight-round Keccak-f[1600] differential trails have probability at most 2^-71 and 2^-74 (general 3m+7 and 3m+8 product laws)",
+      "status": "credited",
+      "points": "120",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1645",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1645",
+        "problem": "pq-theory",
+        "returned_points": "305",
+        "total_award_budgets": "84725",
+        "total_awarded": "84395",
+        "total_impact_points": "3167",
+        "total_initial_points": "81228",
+        "total_note_points": "0",
+        "total_reserved_points": "330",
+        "total_returned_points": "13748",
+        "transferable": false
+      },
+      "awardBudget": "150",
+      "initialPaid": "120",
+      "impactReserve": "30",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-426-d24c3d254f7b-5e0d67e19531",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-351-8f03d5ddfe7a-01a4dd5dac81",
+            "points": "20",
+            "reason_excerpt": "The proof body calls Seven.result (the 3m+7 state-sum law 32m+71) directly. It charges the input differences of the whole 3m+7-round product bound and the leading block of the 3m+8 law for m>=1. Without it the seven-round bound would be 66, not 71. This is substantive reuse beyond routine infrastructure, since the constant 71 and the 32-per-three-rounds slope come straight from it. It is still a direct composition step, and the downstream result is modest in novelty and significance, so band 2 is the ceiling.",
+            "reason_hash": "71d8da9537a4d57e7bbc967be9e1099b3741bff13d4ec5a8516947d6fca55c99"
+          },
+          {
+            "band": 1,
+            "id": "pr-140-d777f971c78a-0b5b5824db6b",
+            "points": "10",
+            "reason_excerpt": "The proof calls keccak_f1600_four_round_weight37 for the four-state blocks that close the 3m+8 residue (37+37=74), and reuses the exact count law card_mul and the nonzero propagation lemma nz. The count law is the bridge from restriction weights to the product-of-counts form, so the use is real and verified. It is also fairly standard, replaceable infrastructure. It feeds only the 3m+8 case and the conversion step, while the 3m+7 case rests on pr-351. Band 1 fits.",
+            "reason_hash": "d1655c97446440d6a1a6d07c7b3821cc5ad5782e25790047b11c0424fa91c891"
+          }
+        ],
+        "reason": "The downstream theorem is verified and composes two credited dependencies in its proof body. pr-351 supplies the core 71 bound and the 3m+7 law, which makes it the stronger contribution (band 2). pr-140 supplies the four-state constant 37 and the count law bridge, which is useful but replaceable (band 1). Two bands plus one band uses exactly the three-band ceiling. Nothing here depends on wallet or account arrangements. The remaining reserve is returned to the downstream contributor."
+      },
+      "dependencies": [
+        "pr-351-8f03d5ddfe7a-01a4dd5dac81",
+        "pr-140-d777f971c78a-0b5b5824db6b"
+      ],
+      "report": "reports/pr-426-d24c3d254f7b-5e0d67e19531.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
+      "updatedAt": "2026-12-13T00:38:24.259Z",
+      "commentId": 7662416969,
+      "needsResume": true
+    },
+    {
       "id": "pr-452-42030f749a27-ee73a6bd590f",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -78,78 +150,6 @@
       "updatedAt": "2026-12-13T00:35:21.436Z",
       "commentId": 7662481513,
       "needsResume": false
-    },
-    {
-      "id": "pr-426-d24c3d254f7b-5e0d67e19531",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 426,
-      "head": "d24c3d254f7bf4803bc3d5010b9e9b2549b4a77f",
-      "wallet": "0xCD9EF000DfB722CB541477c578F1E854F1d35a4E",
-      "policy": "92c7cb7f6d4a11a52128ba14e170d1c0bd4e890fd4cc8c449d64ef56602cf675",
-      "protocolCommit": "2721681181c33ead8a4f251b5c167d7055a16a0c",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T2: seven- and eight-round Keccak-f[1600] differential trails have probability at most 2^-71 and 2^-74 (general 3m+7 and 3m+8 product laws)",
-      "status": "credited",
-      "points": "120",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "1645",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1645",
-        "problem": "pq-theory",
-        "returned_points": "305",
-        "total_award_budgets": "84725",
-        "total_awarded": "84395",
-        "total_impact_points": "3167",
-        "total_initial_points": "81228",
-        "total_note_points": "0",
-        "total_reserved_points": "330",
-        "total_returned_points": "13748",
-        "transferable": false
-      },
-      "awardBudget": "150",
-      "initialPaid": "120",
-      "impactReserve": "30",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-426-d24c3d254f7b-5e0d67e19531",
-        "status": "provisional",
-        "budget": 30,
-        "band_points": 10,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-351-8f03d5ddfe7a-01a4dd5dac81",
-            "points": "20",
-            "reason_excerpt": "The proof body calls Seven.result (the 3m+7 state-sum law 32m+71) directly. It charges the input differences of the whole 3m+7-round product bound and the leading block of the 3m+8 law for m>=1. Without it the seven-round bound would be 66, not 71. This is substantive reuse beyond routine infrastructure, since the constant 71 and the 32-per-three-rounds slope come straight from it. It is still a direct composition step, and the downstream result is modest in novelty and significance, so band 2 is the ceiling.",
-            "reason_hash": "71d8da9537a4d57e7bbc967be9e1099b3741bff13d4ec5a8516947d6fca55c99"
-          },
-          {
-            "band": 1,
-            "id": "pr-140-d777f971c78a-0b5b5824db6b",
-            "points": "10",
-            "reason_excerpt": "The proof calls keccak_f1600_four_round_weight37 for the four-state blocks that close the 3m+8 residue (37+37=74), and reuses the exact count law card_mul and the nonzero propagation lemma nz. The count law is the bridge from restriction weights to the product-of-counts form, so the use is real and verified. It is also fairly standard, replaceable infrastructure. It feeds only the 3m+8 case and the conversion step, while the 3m+7 case rests on pr-351. Band 1 fits.",
-            "reason_hash": "d1655c97446440d6a1a6d07c7b3821cc5ad5782e25790047b11c0424fa91c891"
-          }
-        ],
-        "reason": "The downstream theorem is verified and composes two credited dependencies in its proof body. pr-351 supplies the core 71 bound and the 3m+7 law, which makes it the stronger contribution (band 2). pr-140 supplies the four-state constant 37 and the count law bridge, which is useful but replaceable (band 1). Two bands plus one band uses exactly the three-band ceiling. Nothing here depends on wallet or account arrangements. The remaining reserve is returned to the downstream contributor."
-      },
-      "dependencies": [
-        "pr-351-8f03d5ddfe7a-01a4dd5dac81",
-        "pr-140-d777f971c78a-0b5b5824db6b"
-      ],
-      "report": "reports/pr-426-d24c3d254f7b-5e0d67e19531.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49023452812",
-      "updatedAt": "2026-12-13T00:33:27.279Z",
-      "commentId": 7662416969,
-      "needsResume": true
     },
     {
       "id": "pr-456-e114db2437c5-e08a3dc9ece7",

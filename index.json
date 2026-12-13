@@ -15,13 +15,30 @@
       "title": "Summit T1/T2 exact adaptive multi-target permutation-inversion query budget: failure fall(N-t,q+1)(N-q-1)!, adaptivity useless, sharp q=N-t",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2495",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2495",
+        "problem": "pq-theory",
+        "returned_points": "475",
+        "total_award_budgets": "105950",
+        "total_awarded": "105520",
+        "total_impact_points": "4166",
+        "total_initial_points": "101354",
+        "total_note_points": "0",
+        "total_reserved_points": "430",
+        "total_returned_points": "16894",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-527-3190afab8168-0b1c1470bef4.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/49125534740",
-      "updatedAt": "2026-12-13T15:48:22.826Z",
+      "updatedAt": "2026-12-13T15:48:27.473Z",
       "commentId": 7674712860,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-466-7bf7ae2421d0-9219a0c73355",

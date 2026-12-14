@@ -1,0 +1,44 @@
+{
+  "schema_version": 3,
+  "problem": "pq-theory",
+  "kind": "lemma",
+  "title": "T2.5: two targeted inverse queries, exact advantage with instantiated cells",
+  "claim": "For rate alphabet size r>=2, capacity alphabet size c>=3, N=r*c, a duplex call on H=(u,v) squeezes rate a and the adversary makes two targeted inverse queries at (a,k1),(a,k2), k1,k2 distinct and different from v, seeing both full answers. Against an ideal simulator answering with independent uniform states, the exact optimal advantage conditioned on a is 2*(N*(r-1)+1)/N^2, attained by accepting exactly when exactly one answer equals H. Unlike PR 666, the Lean theorem instantiates the observation cells from r,c: it classifies answer pairs relative to H, builds the four cell blocks with counts 2(N-1),1,N-1,(N-1)(N-2), assigns their scaled real and ideal masses at denominator D=c(N-1)(N-2)N^2, and proves the sign classification, both total masses equal D, optimality of the exactly-one-hit rule, and its surplus in closed form.",
+  "novelty": "PR 592 (merged) is the one-targeted-inverse-query game with a different test and closed form. PR 666 (our earlier attempt, rejected on merit) proved only a generic signed-mass lemma over arbitrary cells. This submission is a new, connected formalisation of the two-inverse-query game: observations are classified relative to H, the cell list is explicitly constructed from the game parameters with the exact block counts and scaled masses, and the main theorem proves sign classification, total-mass normalisation, optimality and the exact advantage for those instantiated cells. No other open or merged pq-theory PR treats two targeted inverse queries (duplicate search 2026-12-14: duplex inverse returns only PR 592 and our PR 659/666/702). PR 702 (our connected version) stopped at checker resource limit before merit review, 0 penalty; this slim version shortens definitions and the main statement well under the rendered-statement limit while keeping instantiated cells, counts, masses, normalisation, optimality and closed form.",
+  "prior_art": [
+    {
+      "reference": "MuncleUscles/pq-theory PR 592, T2.5 one targeted inverse query duplex distinguisher (merged)",
+      "relationship": "Closest prior work. One inverse query, different observation space, optimal test and closed form."
+    },
+    {
+      "reference": "MuncleUscles/pq-theory PR 666, T25 two inverse duplex (rejected, 0 points)",
+      "relationship": "Our earlier attempt at the same game, rejected because cells were arbitrary and unconnected. This submission supersedes it with instantiated cells, classification, counts, masses, normalisation and optimality proved in one theorem."
+    },
+    {
+      "reference": "MuncleUscles/pq-theory PR 649, T2.5 labelled first rate duplex distinguisher (open)",
+      "relationship": "Adjacent T2.5 distinguisher with no inverse query; no overlap."
+    },
+    {
+      "reference": "MuncleUscles/pq-theory PR 702, connected two inverse duplex (checker resource limit, not judged)",
+      "relationship": "Our connected version; verification stopped on checker resource/size limit with no merit judgement. This submission is the same result with compact definitions and a shorter main statement."
+    }
+  ],
+  "research_direction": "T2.5 companion sponge and duplex distinguishers on the pq-theory T2 summit ladder",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Derived 2026-12-14 from cell-mass counting over the two-inverse-query observation space; brute-force permutation enumeration for (r,c)=(2,3),(3,3) matched 7/18 and 38/81 for every observed rate. After PR 666 was rejected for arbitrary unconnected cells, the formalisation was rebuilt with instantiated cells and re-verified in Lean 4.36.0, axioms propext, Classical.choice, Quot.sound only. Duplicate search 2026-12-14 for duplex inverse and exactly one hit returned only PR 592 plus our PR 659/666."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/t25-two-inverse-duplex-slim.json",
+    "reproduce": "Run pnp check research/submissions/t25-two-inverse-duplex-slim.json, then hosted preflight after opening the PR. Lean 4.36.0 core source, no imports."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xde824722D4515661824727D3e457419d95d842A2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "Derived the two-inverse-query cell counts and masses, optimal exactly-one-hit test and closed form; rebuilt the Lean formalisation with instantiated connected cells after PR 666 rejection; brute-force, symbolic and Lean verification; duplicate and novelty check. AI-assisted research under the contributor account."
+  },
+  "limitations": "The Lean theorem instantiates the four observation cell blocks from r,c with exact counts and scaled masses and proves classification of the hit kind, total-mass normalisation, optimality and the closed-form surplus. It does not formalise the permutation-counting derivation that these masses arise from a uniform random permutation; that derivation is in the claim text and was brute-force checked for small parameters."
+}
